@@ -1,0 +1,27 @@
+QUANT QUEST 90 — FREE ONLINE HOSTING & ANDROID 12 INSTALL GUIDE (ZERO CODING)
+
+1. PUT IT ONLINE FOR FREE (GitHub Pages + GitHub Actions, ₹0)
+   a) Open https://github.com and create a free account.
+   b) Tap "New repository", name it: quant-quest-90, choose PUBLIC, tap Create.
+   c) Extract quant_quest_90_online_package.zip and upload ALL files (keep .github/workflows/update-news.yml).
+   d) Open Settings -> Pages -> Source: Deploy from a branch -> main -> /(root) -> Save.
+   e) Open Actions tab -> "Update QUANT QUEST 90 Live News" -> tap "Run workflow" once.
+   f) Your permanent free HTTPS link will be:
+      https://YOUR-USERNAME.github.io/quant-quest-90/
+
+2. INSTALL ON ANDROID 12 (NO PLAY STORE NEEDED)
+   a) Open your HTTPS link in Google Chrome on your Android 12 phone.
+   b) Tap the 3-dot menu (top-right corner).
+   c) Tap "Install app" or "Add to Home screen".
+   d) Tap "Install" to add the Q90 icon directly to your home screen.
+   e) Launch Q90 anytime like a normal app (works offline for lessons, calculators, journal checker, timer & saved bookmarks!).
+
+3. HOW TO UPDATE LATER WITHOUT LOSING PROGRESS
+   - Upload the newer index.html to the same GitHub repository (do NOT clear Chrome site storage).
+   - Your XP, streaks, completed days, journal entries & bookmarks stay safely inside your phone.
+   - Always tap Settings & Backup -> Export JSON first before major updates.
+
+4. WHY PWA INSTEAD OF A SIGNED APK HERE?
+   - Building a signed release Android APK requires Android SDK, Gradle, JDK, and a private signing keystore you control.
+   - Those build tools are not available in this environment, so I will NOT give you a fake or unsigned APK.
+   - Installable PWA is officially supported on Android 12, uses minimal storage/RAM on modest devices, updates automatically, and costs ₹0.
