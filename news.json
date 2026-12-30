@@ -1,6 +1,6 @@
 {
-  "updatedAt": "2026-12-30T00:40:51.481373+00:00",
-  "updatedAtIST": "30 Dec 2026, 06:10 AM IST",
+  "updatedAt": "2026-12-30T01:45:28.882962+00:00",
+  "updatedAtIST": "30 Dec 2026, 07:15 AM IST",
   "feedStatus": {
     "economics": {
       "status": "ok",
@@ -83,7 +83,67 @@
   },
   "articles": [
     {
-      "id": "rss_836149471",
+      "id": "rss_730142734",
+      "title": "S&P 500, Nasdaq fall on tech weakness, rising yields; KOSPI drops 1.5%",
+      "source": "The Financial Express",
+      "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxPa3YyWFFHWkk2d3VCeE1lN0VpS2JXdDgxUEhTTVRFRmt1MERRV1k0UUNJVGc0WkgzM3Y4Z1lNdjZHb2xYZFFkRW80NmFHWFdYZF91aDRfR1BUWU1uUGFwc3NNZWNDbENod3lDTl80MmNiRkhnZkstdVNMd3lIeFA1UFhuSkNjenhqak9DLWJJdTJfOHRWUVlfTzlOeDl0RTdsdFJUNU5yY1ZVd2t3c1Z1dVF4Wl9wQmRPNGhXNzJxSUpOSTE3Z3V6RzdWQ3lFOGFEcmFqMVNlZl9MejNWMEHSAeQBQVVfeXFMTmFwTDVKdzVZTV82Tlpwd0RRejUyajJpVUlFeVJYOHdHSFBrRno4czNMMW5mLXBaQjlTVkhzYjlZa3g1RXZ4N3VyMGctZ0l3YzNQaUdaemg0TGVRdHJZYVIzeldBVFFKcTY4eTh2WlE3ZGNBOEc2cHZETHVfXzRxQ0txak9oczJ3ZUstZXJ2ZHJFeVZmS2FpTEVQay11b0FOUFlKSW5iWGtqSUxKMk55VzhhWFZJSXFOOERqUXlOR0pFLU9ZWWhSSlFLN1p6OWRnWDV2cnp6OUlGbmN6V2ZwdF9WYjcz",
+      "pubTs": 1798594306000,
+      "dateLabel": "30 Dec 2026, 07:01 AM",
+      "description": "",
+      "topic": "markets",
+      "importance": "General update",
+      "type": "News"
+    },
+    {
+      "id": "rss_852410887",
+      "title": "UC San Diego to Lead $6 Million Statewide Quantum Computing Initiative",
+      "source": "UC San Diego Today",
+      "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPY3BpUVVaLXA4cFV5RWZHdV9pcktGUlRPR053SE1qbmVhTVhLZ0h5Ql8xRHBSWTczZmNiY1p2QzRJT3Fsbm52WERLdkFhbVZRSGVPRUZXMmF0dFZ4dENnMEpQLVY4TVhwRnZwVjhGemxUeHdrNUFFbFV6eVVGaE1rSzRweHZIb1VqdERPWmZWbXotWDRIZk81MlVJUVFQTzg",
+      "pubTs": 1798591664000,
+      "dateLabel": "30 Dec 2026, 06:17 AM",
+      "description": "",
+      "topic": "tech",
+      "importance": "General update",
+      "type": "News"
+    },
+    {
+      "id": "rss_194206627",
+      "title": "Stocks Finish Lower on Tech Weakness and Higher Bond Yields",
+      "source": "Nasdaq",
+      "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOWHlnLTcwWkpiUmFzZlktTDFnNUNMWXNCZkI3NE96c2ZOeklTQkRpaC01a3J5NVFxQUFaYlpxOGdGYTZGVDA5c1MtTHlaSEljSUFjMnF0dlJqWUotbzZtRDFhOGRGTTY0TU04bW5ONzBETndVVHRycFVYYkNmaU41OVQzUlMtcmRWWndQY1dIQk50dw",
+      "pubTs": 1798591260000,
+      "dateLabel": "30 Dec 2026, 06:11 AM",
+      "description": "",
+      "topic": "markets",
+      "importance": "General update",
+      "type": "News"
+    },
+    {
+      "id": "rss_248486229",
+      "title": "The missing link",
+      "source": "The Financial Express",
+      "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxPdTFlTmNIQml6cDZxbGREanRZTXdjeVJ1OVl3b1VBVGVqZ092QVdpV3gwMWxCNURoUjVRaDhGWWdHb2czeFFTbTExVm9MajhWNlNVODRjb095MFl0WEtmZ2hpSV9YbEpRVndLVWl5MlF6c1B5dEJyUFR4cER1YzVLcHBrVTRrN01JVzNDVHltUGpNY2FBMTFZaFk5X2tMczdWQUlGUVA1WldYMkgwN3BUUnI2akVCUXAtMVdfaWFWOXc3Tl9IejhkZ0h30gHQAUFVX3lxTE5QUHFTSHRZeVhudFU3RDF0LXZISWJ2aHhKaXQtaWloWUVjTFBjcGptTEItOWFJeGZEOXBTTjQ0YU5jV29nX3o2NzdNS0Q4RnNOQkQ4NU4xdTk4WWNDQl9uX2pNYk5udTB4Vmt3akpWVXEzWk9vTEk4RkpQS1JOSVdObGx2Zmp0dGUzVUhYWHVPZHlJVW45RW1mNjZaZUx6RFBnM2pxTmRDX2l0VWFDX3F3dEFsYl9mejk0Z0g2Z0lGdkxLWExBWFhLZVJPRTJYY3U",
+      "pubTs": 1798591100000,
+      "dateLabel": "30 Dec 2026, 06:08 AM",
+      "description": "",
+      "topic": "business",
+      "importance": "General update",
+      "type": "News"
+    },
+    {
+      "id": "rss_865084104",
+      "title": "Equities end lower as AI worries, rising yields stir caution",
+      "source": "Reuters",
+      "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNVzVIY2VFOGlvR29YLS1CTVRMMjhWNEFZS0dmQmU2OWZidGZEcTB3TDVLdUdJZUZnYnpRSE5sX01QRlVZWmM2SGoxMXBEZDd4VGhyeVJZYTF1bER0TmpBNnpLSzhHUUxCbFhqU05HWFdBWkdQV2pBa0lfTzN6aUR2RFkxbnFycGpORFh2RkNZZEc0elZJeWd5X3VkQkhfTzBMQndmUl9lLWlmOWF2",
+      "pubTs": 1798590975000,
+      "dateLabel": "30 Dec 2026, 06:06 AM",
+      "description": "",
+      "topic": "markets",
+      "importance": "General update",
+      "type": "News"
+    },
+    {
+      "id": "rss_872708997",
       "title": "Why Goldman Sachs expects US inflation to fall in 2027 and when the Fed may cut rates",
       "source": "The Financial Express",
       "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxQVVRvd0pQT1BrbHZVbERxV3I4N2dKQW96Ny12RDhjSHVxQy04SFpuMWw5NTZWd1EyaTBoQndWbW9nM2FoRU0wcDZzWUlqUE9PRWVpdzBYVzJhSmJrMlJTNkgwV3F6WjM1aFBRX2RQd1c2NXY4VjdIRTRMWUNRenhUc1VjWG1RVVVKQ0U1NlNoNzhzWnBmbTQzbm0zeDBaQUJ0X2E2MmxLUjM0NlZobzk0U1hObEo0TDRIaEttTmhEOS0xUl9LTU1CRmpn0gHQAUFVX3lxTE9wWXB5M2lfellzS2cyZlkzRUhXeVZ0YUZLZDZJQ1E2Q0pyajRGc0dQTHliVGJUZ1l5c1B2cWVyanVyOEFPV0h3SnNTcnh1Q3VGUnVCS0kzdmFnaUpGZTlfOTk4clhXYnZzbWViN1hzSm9iem94T3loQXBrQXJVM1hpbVdodVRscFJfbUZjR3JuZERKNm56SW5LT0MwdnRQZ0dVRHB5bFR6SnRmNVRLckZXS1lQZXJyYzBWLXVrVXZCc2dnTDNTZDZtNFlzLXlwMjA",
@@ -95,7 +155,7 @@
       "type": "News"
     },
     {
-      "id": "rss_703898822",
+      "id": "rss_208919175",
       "title": "Days after India-EU trade deal, Luxembourg Royals to visit Delhi with business delegation",
       "source": "The Indian Express",
       "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxQWDk3VkhzQzJvdkE4ME1JcVBHUHdkb2RncDFuQVFBOU9iSUhjVkphbE9hb3NhdV9OajBqTl9zcGNLNDBwd0lhRzNZaXdrazFtX2EzMXZuWDQ1ZmNCbGt2YTJ6SkMtLVE2LThYeHZDd1ZnMUI2bFdtZFVycFBsbkV4dTd5bEY0RVYzN1RYN0NPYjhVem9VdjJDZnh2dTZ0X3V4WXZUcjJDRVFGbUZ5Y0t1a1NVUk5neHh4azdxYzMtWXp3YlhQUWdqRkFsczZkMnFZMGt5MdIB2wFBVV95cUxQaXBRYl85VlVWYnV6VDJoY3lWeDBUcEk2dDA0SVlnYXk0cDdHSkRaTkZHalo3Z3lCNktvTVpzdmNTVTJZWUhvanJZODEtTldZTWQ2YTBNUDAxWWNaaGlqTzR6QzNCZU50Qm5tN2tndW9SbW9XQmFNblJrTzAtcmp4aGxvRTZwMTJ4SzZpVVlaU1E3RlpLZzEtSE12ZENDQ0U2MGxZN2ZxSXZGcmFFckVnZnZzOHhsWTlZQUdfYkhyNTIwVGtnZ3gtVjhUWkZLaTRNeFNfYzU1akZQaE0",
@@ -107,31 +167,7 @@
       "type": "News"
     },
     {
-      "id": "rss_505938312",
-      "title": "Stocks Finish Lower on Tech Weakness and Higher Bond Yields",
-      "source": "Nasdaq",
-      "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOWHlnLTcwWkpiUmFzZlktTDFnNUNMWXNCZkI3NE96c2ZOeklTQkRpaC01a3J5NVFxQUFaYlpxOGdGYTZGVDA5c1MtTHlaSEljSUFjMnF0dlJqWUotbzZtRDFhOGRGTTY0TU04bW5ONzBETndVVHRycFVYYkNmaU41OVQzUlMtcmRWWndQY1dIQk50dw",
-      "pubTs": 1798587720000,
-      "dateLabel": "30 Dec 2026, 05:12 AM",
-      "description": "",
-      "topic": "markets",
-      "importance": "General update",
-      "type": "News"
-    },
-    {
-      "id": "rss_712551357",
-      "title": "Mumbai to stay India’s top data centre hub. This city to gain most",
-      "source": "The Financial Express",
-      "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOTVhwTndmZW5SWVNkQXdlc3hwNUVNS3hrd3lWSUZYY0VmYUJ3YUEyb09hV0l2eVo4dDhfeldLUk96aHBZWDJ5VGtNZTZoYW9yNUYzR3U3V0o5clBPUVp1cUtkMnQwZWZlWUYzdXlVQnh6TXB0aGZXdzNVOWN5dVhYdURRay1uTndnVDdxVElpZmYteE9GX2RLRHhJRFphVXVHZlY5T0dTY1Fib0E1Unoxc1lSU0o5R3JBU25YbNIBwwFBVV95cUxPUzFpM0hmNnJOSlVfX043Z1JyTXRuYktxcmJ3R3NjN2JhMG1vTTBzTDAzWmQ3TEg5TjlqT0RhNUk1WVY0aWxPWUk0bGNCVVZvelJKOGVNQ0wwVFgyYjRnSEFWR1hBYkY5X3ZlSTRXZjRicEg4bHZLUHotQTE5MUR2QUtLZUI5UVBhem14OW8tajIyN3dCTE5IWF9oVXJaUDBqVzRqQnAtWTg3N1dweTJCSGRnd2lFMS1jdlktQnAyb01pT3c",
-      "pubTs": 1798587000000,
-      "dateLabel": "30 Dec 2026, 05:00 AM",
-      "description": "",
-      "topic": "business",
-      "importance": "General update",
-      "type": "News"
-    },
-    {
-      "id": "rss_751782379",
+      "id": "rss_416230148",
       "title": "US stock market today: Will there be Santa Claus rally to cheer S&P 500, Nasdaq, Dow Jones? Check top gain",
       "source": "The Economic Times",
       "url": "https://news.google.com/rss/articles/CBMiqgJBVV95cUxOenkyX1hqbjZqT1I3WEpKbUtGUHlRX3hoMHRFVkJfVXhXTy1JR3ZLU2hLNHVZcmZfcHBORVpna3l3MGJMZU1vMUZrdlVvM1BwOUkxV0tSN2hOMkpQMVgwbXdfQS1Vc3Q5RElxT3JHcXk1dmZyUkl0UnY5YWxwNUgzcWc2cnotQmVIZ1prb2F0YlZ4UW5uamxLLUFDQU9oMlVLWUZOdmFfRi1WLUhDaFBvcUlsNHVtazgzSWlCLUtxYUFWY1BrNU1yb3NhR3J6TXVuZGpqZV9OSlk3ajgzM2RFS3NZMWVibGNJVWFJRzQ3aHBVbXJ2MndRdTJ1MjNHYmJva0p3OUZkQ0RMNG95UHBGSE1IVHYzelN2UUNwR2hVdENoQlZUaWtzcjNn0gGvAkFVX3lxTE1PVFZuNmJocjhseUpPTWVrbmdSUkE5SEpjOEtKUTc2RE9rLWJxTXJuMHlYdVBYRmZ3cTdpdGh3QUI0cU1tbFpRVWNIRDNKNHBLNFJKUGl0WTNvNkdTM1doY1AwWHVoeW9VNnk1WUk2ZEd6VW5uZzk5MngxNHhVRW4zcmNidFNUbFJYMENjQzdrTkFMVlNKNkFrWnBveFFJMV92SlFILUdUdlRMZFNCSE84RWVuMWdwclpWSFJBR0FaWXZWYTRlRmh4dXZDbGxEZ2lCQXpGZ0dMWDU3eTQtWUhueVJRZ3FNcGRFZVJ6QzJGbDBoaGVaSVAwRzREaU9wUV9aZ1VUYldiZHdJdkR0TnlKYjVhWGZsRmlaMjNlWmJUVGV2Ry15eGxMRlJlcEpBSQ",
@@ -143,7 +179,7 @@
       "type": "News"
     },
     {
-      "id": "rss_329604243",
+      "id": "rss_609508193",
       "title": "Rigetti 108-Qubit Cepheus-Class System Passes Customer Acceptance at India’s C-DAC",
       "source": "Quantum Computing Report",
       "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPaG9ybFEwaGd4a01GMHZhNGVOUzB4SWRVczUySTUzcXZJX1pQVzhNOThQTXhreFlIaVZOMWVPYzdzYUhTdkFNVUZHUWxyU2hVcXA5Y1dxR2pMMHhZMUdXeGtId0EzVjM1RUx0bHlLZWJ6RHd0UWFWNldXbUtrR0pMTUhzb2ZhbFVrdk9KX25xaEstZzFrWE5LdzBXeGxiRE1FOXAybXZKdy1oSUJVNnRzR1VaTkdQNE1f0gG-AUFVX3lxTE5kcGJMQjA5YzRjeHREYjhwQVVhQThTa0RXLXY0Vnd2WFhXMkt6eFlXcThQT1YtdkpScHNMMExWNUYwcWhYbEpYUlJjdm5oX05vX0tNQ1F5ZjExOUgxQk5CSlA5cDdvVzlieE84eHAtUmFfT3hxd0VfX0k0cTB5Tm5qNkhNYVZYYk9FdUJ4QUEyMVlNM1VCaURrX0Z5SWY5SGZNR3JMb29iOTBTeEZtbjdObklDT1FoUDNZWUdOWUE",
@@ -155,7 +191,7 @@
       "type": "News"
     },
     {
-      "id": "rss_502036952",
+      "id": "rss_151071839",
       "title": "Energy transition outpaces climate diplomacy",
       "source": "China Daily",
       "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE1sNUt2LUtSclQ2aTVCWUYySVJraHNsNGlUWmp6aEs3endVdlNVTlBNQmdqOEl6bGlETGtTQjZ5b1plaTl5c0ZWWHVoQTI0bzd4TnNPQjlNdlRKclNuVVF6dDQ5TkxSa29ud3ByTUdrd2ItVEJDNjh3ZVpzZzU1QQ",
@@ -167,7 +203,7 @@
       "type": "News"
     },
     {
-      "id": "rss_521459530",
+      "id": "rss_845961881",
       "title": "Trade, finance and space to top agenda for Luxembourg Grand Duke's India visit",
       "source": "BusinessLine",
       "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxOVThGdWV5RmhqRV9Dc3dlYmhUMVc3dVRqdDZOSHhvQ0xxMEUzek4xX3I0UXp3ZmpRd3ZMVU9mSzVFWnBINTdLMDNMZW80NEhMTV9MNGVTNlRJUVZCV3ZGNzgtZ2pJY2YzT1gycHBSZ1hNTkVybTJkakR1LU9ZU2QwUFhFbDRJS2tfb1lPdERsVnVsTDM4ZUNTa2JWVFl3OXhQM1hIZFlHWDNBRExNMGRXRXNzZmhzWnlPVmhBX3ZLak9PRmN1dXJfVzBtNWZESUVsLVBuZtIB2wFBVV95cUxPRjZ3TzFGdEhjWjBVTWUxdHpldFktTE5YWkZoTmhFZ2dhN29Ia2hmd3JYOGVWWXQxUnJFaHVtTmZyYnRBNGt6bThIX1FUcXV3OHQ0WWJjT21fNFlWUzJGSWJjZTRXbzNiMHM1Y1g1UTNFUmRzcEJTbTMtYl9MYzZNR2oxdEFVcnhnbVdKM2RhQ0Z4WFE0eUtGNjhkZTBib1BHRngwRTM4QmJNdjg3QW1uWXZNSmUtZ0xoYkdnODdFOXktRTUwNnNTRmQ4Z2V1WGJBRThPeTgtUHNGM1U",
@@ -179,7 +215,7 @@
       "type": "News"
     },
     {
-      "id": "rss_831302974",
+      "id": "rss_796086225",
       "title": "Rooftop solar projects mandatory for new government buildings in Maharashtra",
       "source": "Daily Excelsior",
       "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPWHZSbFR6S3J1QnJZRVJzOTdfcG5xVXVLY2luejFQYUdnRzcyUWxoYTNpeXF1eG1CSkxmaUN1bzcyU0k3RnpjVTBhMFMwR28zSEp2Q1o5YnRkLWExeW9ycElvcEtoVk1Hcmg4SnB0eGFOeEU4YTNmLTlubkdHcnJzQ3NXeVZScW1aSFhfS0sxX2NXTk1HQnRPM3JtckluYWtqaVZodXNRTUNGbDdM0gGwAUFVX3lxTFBJc3V5R0pmVXNGTTZERlRvMUtDNWZqSl9pdWNzbklBUmtDM29yV09RemxnbFZXeDFzaktPZ1NsSFY2cHJZZ0lMaEdfcExBMTcwbUZKTk9TbDlOeks2b2NrZGc5U21vWlpEZEFSb2lEV3J0enY1SHRDenR3RndHd0lHNldBbVJzd1Y3bU1GRWFVNE84UUQ1Q3l6LU8tMXd4ZnliX3piVEtIaDBTM3lndDBY",
@@ -191,8 +227,8 @@
       "type": "News"
     },
     {
-      "id": "rss_276007608",
-      "title": "Google System Breached by Hacker Who Stole Gemini AI Model Code",
+      "id": "rss_783437873",
+      "title": "Google System Breached by Hacker Who Stole AI Model Code",
       "source": "Bloomberg",
       "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQZE5maU0ySG1yaDJUTlM5YWpINlM2Nk5JYzlxaEQwWnQ0bUY0RGcyeEJxbGZGZkNhdXQtTEROei1XUVpnaWxxYXRHdmVRU3RoaXBVQy1DT21zVjVmMElrc3NhTWVPYlBRQVlEazVzN3huQUFyOGotTDFuVXIzMnlwOVpxcWtUbGEzQmFUQW9JU183SU5iQ1lKRXdYcGI0ODlyYURjcS1RQ3FMVGw1M0ZRWWhEeHE",
       "pubTs": 1798584789000,
@@ -203,7 +239,7 @@
       "type": "News"
     },
     {
-      "id": "rss_989833870",
+      "id": "rss_828585576",
       "title": "Union Budget 2026–27: First TReDS Receivables Securitisation Transaction Executed; New Funding Avenue Opens for MSMEs",
       "source": "Indian Masterminds",
       "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQWFRHYjhvYk1PWThUTUlHTlpMSHdUenNHUzNvb3ZhcTJHLUdxY2h5cUwzXzVmOTNtTDhuQmJDdlM1UXpnWWRoTXR3ay0wUWNwT2NYejAxdFdfWEM5NnR0Mk9mZ2xQb2lfb1FfNWw4V3prQkNlWUlSUDJjN3hvQ1BXVGR5UnpKdkNRMGFrUVVvRnkweGtvLWNhd1JzbVpIaDFGS1EyUlZIeUluX3hZYjZab2xtTQ",
@@ -215,7 +251,7 @@
       "type": "News"
     },
     {
-      "id": "rss_49798229",
+      "id": "rss_269740274",
       "title": "Gold price faces a mixed monetary policy landscape in 2027",
       "source": "Kitco",
       "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOdHZlQzNPM3FreUREZVpTLVBQLVBZRXNTQnBsY0xCMVVMX004Vmc5ZERRN1V4dVlzYzhGYmtKcWhHTTdIejk2a1Vkd2V0NnFMc0lkN20wNUkteXkzWXVQdUlnMXEwT005T2hnaDBXcUtpWFV2eGg4dUZza1psY1ZSdWJ1QmNiXzNPUG5Fd0xsSlhKNERxUTVqbmFxcHZIOU1Q",
@@ -227,7 +263,7 @@
       "type": "News"
     },
     {
-      "id": "rss_171784402",
+      "id": "rss_35980022",
       "title": "Google says hacker stole code of two Gemini AI models in data breach",
       "source": "Reuters",
       "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPTl9XaktTYjRCMlNwZ3Y4LXdkREFPTXpUY0tjYWQycjlrc3A2S1gyd0JDM29QbmdJUWJPMUMxMTJtb1lfVVZnQlZreXJUMUIyTGlMSXNjLTA5VkhmLW9OOE1qQ2E1emJ4Sjc4dG5EMy0xekpObzFpVEkwZVljV1pKS3NjTnJ4b2wwSDExZV9kYkFSeGhUSVhTQTBWVTAzWnpwTG9YZlZnN2NFZDRjUHNqREhLSVRReTM5R2ZJMGpLdEdmTEZy",
@@ -239,31 +275,7 @@
       "type": "News"
     },
     {
-      "id": "rss_919812284",
-      "title": "Equities end lower as AI worries, rising yields stir caution",
-      "source": "Reuters",
-      "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNVzVIY2VFOGlvR29YLS1CTVRMMjhWNEFZS0dmQmU2OWZidGZEcTB3TDVLdUdJZUZnYnpRSE5sX01QRlVZWmM2SGoxMXBEZDd4VGhyeVJZYTF1bER0TmpBNnpLSzhHUUxCbFhqU05HWFdBWkdQV2pBa0lfTzN6aUR2RFkxbnFycGpORFh2RkNZZEc0elZJeWd5X3VkQkhfTzBMQndmUl9lLWlmOWF2",
-      "pubTs": 1798579439000,
-      "dateLabel": "30 Dec 2026, 02:53 AM",
-      "description": "",
-      "topic": "markets",
-      "importance": "General update",
-      "type": "News"
-    },
-    {
-      "id": "rss_267636266",
-      "title": "Rigetti Stock Soars After Major Quantum Computing Breakthrough in India",
-      "source": "TradingView",
-      "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxOM2tmZ2Rkdy1rNVhPTzR1blBmMGdqME5TeEsybGIzV2dEOUZFX3BXVHFZdXY4UTVVelZ6LWdnMVZpc2k3RmJFSTBfQm52cXNISjZPamZacWpKWWN6Y3BFeWRTUG9HQzlnUHd3X0ZEd1RkeTFfUm1DeWVqOVNQdlFjczZzSjZKaEhnYnhfWUg3V1VRbHVtNzJtV0NpVWhWeHcySDRRVTZLR0FGdlJ4VlF0TlFkMDR2M3JyeUhHOEpvZ2RYQUIwNFJnV0tybw",
-      "pubTs": 1798576496000,
-      "dateLabel": "30 Dec 2026, 02:04 AM",
-      "description": "",
-      "topic": "tech",
-      "importance": "General update",
-      "type": "News"
-    },
-    {
-      "id": "rss_862116253",
+      "id": "rss_369050530",
       "title": "China condemns US strike on Cuba but hails steady ties with Washington",
       "source": "Reuters",
       "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxObU5QQ1M5R3paWVBZc01NZFJiX21DUjAtQzhVRGlKX3lhc25CUzNmWTBZdzJVZHFqelM1M18zM1dXV0JSQ3FqRmhoRG5qZk5xakpDbWR3V3V4MnZHWXRkTEF6MzJOV0pFSjZEUE9QcnEzS2h4U3E0b0dSZHZZTjY1SFZtelNKc3Jza0RJWTZPcksxN18ySWFZ",
@@ -275,7 +287,7 @@
       "type": "News"
     },
     {
-      "id": "rss_835177195",
+      "id": "rss_681235998",
       "title": "30. How NGOs Can Secure Funding for Solar Energy and Renewable Energy Projects",
       "source": "fundsforNGOs",
       "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxPRkhlcldmc1BXMW9tUFFlX1BnNzJieXduV0hyUERPSVVLQ2dLbTlwTk1aWVpERGtVdDdRMkRoQjlkbXhXMTEwNlpZVnlUT2NqOGlwTUhYWksxMlJyVnJWbVJrbzM0ejFZaTNmU0ZPT0JDVm1WcW0wOWpxaUtsSmUwbTQtcnZjUUFQRXhIQTFQbTRpT1M5S3Jpa2ZPZjlJVjBLT3ctY25scWVwZllwS2FubzZCcndnNTZ4aXIxQ2VjMTI4NzlJZUVBZjdhRzRJdy0tekdjaU1nelRTa2Y1VlHSAeMBQVVfeXFMUGluUzdVSmgyQ0FtcTlleHFJOHFtZnRlWVR0b2pfUVplLThINmZOQlg4QjZtX3NyVm5xeEVZT1M0bmhXaEU4bk1xMXNvQmZnU0dOR1UtSzFWR0p0QmV1Ymg0TlVYcnpaeE8zU21yN3pTeDU0b29KYWMzekx4eWFwR0xNa2VZSXhydEtJaDdaczNvVmpfVFBTTFVBWnJ0a0toMEJnSlp1a1JKLVV3SWprRndjN1VVRE9zeU9Zdzk3dmtxTDhkeXZOWE9qUTV6ZWw5U0Q2a0dpdVJzS1E4ZzMxdnV0MVk",
@@ -287,7 +299,19 @@
       "type": "News"
     },
     {
-      "id": "rss_697400484",
+      "id": "rss_442579368",
+      "title": "Difficult year, but a job well done: India Inc looks ahead to 2027",
+      "source": "Business Standard",
+      "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxPQ2tvUGJVcnRVYUZxQ2xlVjhYMHU5cUVkZl9vcjBZZTF6c09ja1htMkI3ZWN2cWdQQU5tdlA1Z1RvaGgzOXUwWldZTDhiRERLaTNYLWRnWFZaUGlpUlZNT3JzVlhfRnd6d2NZTmpZX05HaFEtN1FCUXJxWk9oeTJwTnduZ01YTGtNUE5ha0RZRVo2aUVncFZKVjJoYjRCZE8zLXo4MFZtd21SMF9DTmE2bUNQcTlVd2VuZk9Kc3gzSXdNeG5idmMwYzRmNjXSAdIBQVVfeXFMTXlXQ2ZFQVlUamEwcEFJUkRRbE9BRjJQWWRpNmFZZTluU245N2JraUY2aVd1bHM2V1c0anJORXhadVdvYVpOOEI5Rk9UX0I2cDRZZWtVcndRVWZfMmhUX0d1bmM0V05GQm9ERGwzTlhMaG9MeGI0WGprV251aFlFbHhMakZuaGs2V0ROWjJXTkNGNG8xWTJ5XzhOYV9RTHlJaDE5ZGh3S0ZqYmk5eWdlSHpiOUtWTmR5Z0sxajBYb3pfaU5XUlgzVENsT21Fdm41MEtB",
+      "pubTs": 1798567617000,
+      "dateLabel": "29 Dec 2026, 11:36 PM",
+      "description": "",
+      "topic": "business",
+      "importance": "General update",
+      "type": "News"
+    },
+    {
+      "id": "rss_783553649",
       "title": "Rigetti's largest operational quantum computer goes live at C-DAC’s Bengaluru facility",
       "source": "YourStory.com",
       "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPN3pzckx3VzVBcklNZ1FBU29DTkg0dGExUzlaNEVYNmc4Nmw0SXZoMWY0U0ItMVFUZ3hLYkFZRmZheGlIYzRFLXQwMTJfa19ibWFweFd0REM5M0pWaUVpaEtieVR2WFhOUy1ud18wdEFqQU1hdmZCanJEaUQ5Rm9NbXdTXzRMVlRLeGxXQVFxVFUxVVc0VlRuQ1ZvbDVHUnQ0ZHkybTh3",
@@ -299,7 +323,7 @@
       "type": "News"
     },
     {
-      "id": "rss_689972677",
+      "id": "rss_957901438",
       "title": "Budget 2027: India's First Budget vs Today's — How Big It Has Grown Since 1947",
       "source": "NDTV Profit",
       "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNNElNY1RjNlZGcjFwTjdacjRIajhvVGFVVmxMNU9PR2diUXBza0dfYUd4cHNReG9wc29GSWVaZzFvRFNYNFU0U2poUnk4enMtVVFDUlAwUDV1SmplZlpWclFpeXlsTkUyd29BZmRtNjhQMFlsVHkyVzhUZGJWbllOWEFtQTNWZjhsNXJvYTd5OTE1Z0hTcUI2RE9CYk51NXgtMDFXX01ORnFkSGQyRTdWX0M1bUdkYV9xc3fSAcIBQVVfeXFMT0hLajAwc3NyYS1tNGlCRjh5eFlXMjhfMUxLcjhYMmFvSkZkNHNXT1hNbDRKSXZ2YUZNMW5yUm9uX18wWk15OXNJMjEyRGZfX2xJNFdibFJ2WmVkSjZJVnBKUWhkSnVMVXJsMDRLTkVqZUVrbGdtUU9rYjNoVzduNjBDUGRCTW0wQm9XTnpHMDhLenNFNzNOTEptcjJ5ZC13Y2xBd2VocTVHSFpSdlh3dUlSV1VhaW1RdDdSR3E0enlJeEE",
@@ -311,7 +335,7 @@
       "type": "News"
     },
     {
-      "id": "rss_98134108",
+      "id": "rss_743947004",
       "title": "RBI AI Guidelines 2026: FAQs On The RAAI Guidance And Model Risk Management (MRM) For Banks, NBFCs And FinTechs",
       "source": "Legal 500",
       "url": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxOekFGRVh0WmY4VTB6WkZVRXRBTzVySHlMejFOZ2pHcmJSWFpYWC1rTjExRVpTNzVTLWR5M1RndUx2Q0hLREpWdGxwSWtsaVlEU25Qamt2NDcwRF9hNUdhQVBaOUlaNWo0RnYxUXdOVWZCLUdvdWszQU9remkwZndJMUlsa3NJR2V4NGtCV0xqTG5KQU9vdTNaWTVxM25VNnRISGRSZWNfZkp3YjFzb3ltV3RGeW92MUZaMy1lSmhpTjZNTFFIVjdlaFFXaE5HSGFkTzVETGJ3cFBXWmQySVgwa0YyMTFlYThtM1JjcmNGSWtTemZB",
@@ -323,7 +347,7 @@
       "type": "News"
     },
     {
-      "id": "rss_939566789",
+      "id": "rss_266633540",
       "title": "Türkiye's Erdogan urges tighter ethical, legal rules to address AI risks",
       "source": "TRT World",
       "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE5XcTFMQWtIY3JNUUZqRjlINlA1aHdmeWp1V3JuNkJ1eDZmZ3FUamJWSThjblpHTDVmMTZrcEpCa2ZMbFYwclpJWVREekVoU090ZWFIeXplYWI",
@@ -335,7 +359,7 @@
       "type": "News"
     },
     {
-      "id": "rss_195399086",
+      "id": "rss_39429636",
       "title": "Maharashtra govt transfers 21 senior officers in major bureaucratic reshuffle; planning, finance, civic bodi..",
       "source": "ET Government",
       "url": "https://news.google.com/rss/articles/CBMiowJBVV95cUxNWW5KQjJDdmliT09xMnBvQnlYRl9hWlVfTm50dk1ZY21zeDIxYWM5M3Q5emNXc01CRjFDTGN0ZHg4a2lDRFNtX1JCQS1UZFJGa2tLZ2p2NWV2Y01FYXQybXhRTnRnQ3pyQjhYZW5NcXdLZGl4SEJUZ3VkZklqdndxNHdramVaWV9NVHFJZVF6ejY1TkFmV1pYSU45M3ZTUnNDb21XZVBvT1FLOXdNOXdhNVZKR0RwbWZTZjF0em9QdXB4b2pQS2ZJYThBWkpnS2Fpa1lleHpNOUlGaTJfNkEyNjFva0ZBMTM2OFIyU0tST0dRSHZxVmRnY250cnJhdG56czlXRTdrMmtNd3BhOHd5bHZRMVJsQ1pmUXlrcnZfOTFXUGvSAagCQVVfeXFMT0pOUEV4aDJnRXhVcld1QVJFbWg1T1FNTUpuS2x2VzZaRG9KblpTOXBPMGd0SUNkUnUwaXl1T09hNk5wSUY1ay1HY3RrRS1qX28wVVlUdWx2aDBUVldCVlpsT09jaENwUjdLUWlXeHVwTUFJZF9pSGRlb1ZsLVNrcE9HaTBiQTdCRzdjU1kwVUp6QWlKOU1manRxdFZOc2xtbXAzTTVkazBINVoySzZISkY5aG51LW9qdVA3bl9jbk9Wb3pWNVJLV29yVnBZbGU3SloxOWhCVmd2UGlvdVhXN3V5YU9KdzRtRjZUdmRKSmFDVmVydm43Zi1Mc0xIM0JwWE00ZVduTVNNOFc5M1Uwc0V6Y1gxbnlXcTU2ZjAyZkJQYkxDX1lqQWk",
@@ -347,7 +371,7 @@
       "type": "News"
     },
     {
-      "id": "rss_454317058",
+      "id": "rss_25312304",
       "title": "Latest News, India News, Breaking News, Business, Bollywood, Cricket, Videos & Photos",
       "source": "NDTV",
       "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPMzBjYlRUVDJwcXN5VmJaX3N1TzlPMFQ0UFlReGhnMTNUdVM1SHFNMm1ELTBRcWhtQ0ZhTUozM0d0RW41SXo1Zm9xMGFMUzh1MW5zdWpKMmdfSnVCSXpLUENLWlpqaW42cnVSQkZkV0RHbXpWdTVJVnhJODBNQTBXMkdyVXV6QTNDSlRCMk5VZkZSU0E",
@@ -359,19 +383,7 @@
       "type": "News"
     },
     {
-      "id": "rss_898716355",
-      "title": "India's private equity funds shift focus from paper gains to cash returns",
-      "source": "Business Standard",
-      "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxNM25GdVh3U24xVWFyNGU2UVlLcFJoYmhRcFh1TmNtbWMxMHdhLVhYMmFRTTNvazdDWG1RaXVUVlR0a1RlTlJzaVFPT3VaUUx5aUJNanc3YnNCWVN1emhqTmgzSTZ4Ulk4elFJTmN4LTRNMkwxaDZlOWZtUEJrSEZSNDFScmV3SjM1UzNFc3VzRXZycmM5YWxWU3ZNeVdvTFBjVmZJeVFKTUVfUzJ6ZXF0WnVXSnV1NVlrckd1NW1scm9MVmdKUGN6TlVnVUZZaW9wR2c4YkJWa9IB3AFBVV95cUxPMlhzREJKejVmR041bzd1OW40NjZBaUxVeFpwaTJWZFZ2VlI2SlladDZINk05NHJCRmZZYjhBdHFYSVE5emJSQ0RyNllKbXlTejNoN3FXRDBLdjZaWVkzQ3A1d3dLczFaUHZEeGI0MTZ3RXdmOGZXaE05ZUR2QmRRNHBoSzgwOGFFNEVWZFNGS19PU081WndPTnlpNE92c2R5dmdCMVVkSFNtUFhxX3pvNGZSSVZBbXQ2OXJqc3EzWjFhaklBT3R2WlNkaTZoU1hnRjFIZlpTT0ZkQW03",
-      "pubTs": 1798557842000,
-      "dateLabel": "29 Dec 2026, 08:54 PM",
-      "description": "",
-      "topic": "business",
-      "importance": "General update",
-      "type": "News"
-    },
-    {
-      "id": "rss_968281995",
+      "id": "rss_22738199",
       "title": "US Stock Market Today: Dow Jones, S&P 500, Nasdaq trade flat; 10-year Treasury yield tops 5%",
       "source": "CNBC TV18",
       "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxORlpidU9vZTQxUk1hcEduYzJhNnNTaVJJb1Z5MU9pNEhpZ1QwMzdMVE91OXVSM3I5cGtWVkZRWUo4dU1zcjhseHcxYThWNktIaWpZT3phcURkV3h4MGRNRmxkb1RJUnJSWDdWYktmNFd2THZCNEFCWG10Q1Qyc25nRndlSmxWN2pPWkVIRmJQN2RDaU9xeV90NXhtazI2NkFwZG9Zdk5OS3BfcFox0gGyAUFVX3lxTE5XNU9IVHZucE9nblpoSC1qZ1JyR21laXF1V0lvY0tzWjZaVG9LUXNibTZIYnJQYzdDZ3dXN3Y5SkwxUWJHcFVqMTgzQURuQU9lNGZ6QUdVTEpEV3d6QW5OZi01XzRqcnVtZm5KUFRKMlRfZjFzNE56djhFYzI1cE1KcUM4M3haNWQ3WDFfSURMQkxLZHR5NDB2aldETTkxYTJsVnRhLVBQNmJkUUZFaTU1RWc",
@@ -383,7 +395,7 @@
       "type": "News"
     },
     {
-      "id": "rss_801905534",
+      "id": "rss_228837265",
       "title": "Sensors, physical AI and quantum computing: Experts predict what 2027 will bring",
       "source": "Fierce Sensors",
       "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQR2J2bHdFaUJEeHdIdDdoX1FySWp3RUJsRWZYdVpONHpuNTc5QnA2SGRDRXMySXExUFZaUWl0azlDYjVWU015Zk9RS082Qk1GazV2eUxIVlVweHFQVXVQMVgxMFpVWmVsRzh2cHdoNzAzdXhyZVRGT2xwa2JIWXZtZG54RVB6LUwtcG5palVRc3NnaEtick1BUXRYeTlHRVpFbXp5aFdHdElnM3EtQkxCdlJnZFZwYjJRTHR4UEhSVWM",
@@ -395,7 +407,7 @@
       "type": "News"
     },
     {
-      "id": "rss_10246312",
+      "id": "rss_211015396",
       "title": "Ojanvu launches quantum computer on cloud",
       "source": "BusinessLine",
       "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOb0VsZ3l1aUxORHBtRjkzT3dueGZWbUNuYUxhM2k2Q1V2VTNaNXJqNlFubHM4cDJOMURYX0s5d3RRaEliN0I5eDJJTl9HQnd3UFdleU5PcUYwVzNwbW1mX1lBRVNiYWFJN0tybGIwR21DaVdUX01MU1Y2XzlMWlRPdE1oTXdSUHhUSHJTTjgtLVBydFZqSkhxXzJldE1GOUZXTl9vRURicHFCVmot0gGzAUFVX3lxTE11aGRBd3VpMk13dUdWNEpMRlJuREVabjBpWXFGYjhhMEdsaklSRHl2VTQwMHU3YzktQXplTlEtSUFlbjNpYVpXUFRibTdLX2czNW9sblk2VVVKbV9rU2stcUE0UDVaZW5zcHJKZlRQdmV0WHJyemtyZ2dzN0V4dEpVOE80a2tacXRfUkYwLXZhVGdzQlZ3Tl9yTFdobWY4bTZPX0lFa1BFRGJNYlo4bXdWOG1j",
@@ -407,19 +419,7 @@
       "type": "News"
     },
     {
-      "id": "rss_411519411",
-      "title": "US Stock Market Today: Nvidia Bounces After Selloff, But Dow, S&P 500 Barely Move At Open",
-      "source": "NDTV Profit",
-      "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxQcTNWaEFJczJqa1QwdmdFUHd1eUE3OHg5M2NCbUNsSFRlYkxQNjk1RUcteWtKX3lNOE14WG9NVGdRR3BGd1lBV09rNGQ5dmpCX1QyeWwtMVVuLXJucEZPaWlmUXdWdEM2SDFwbFRJaC1uMUtUSFRoMTVtU2ZmYUhtdkR6dWVhMEdCdVJwbmdmMEpFbklWekV2Znl0cmxvWWlycEFENjRiU3BxeHJVMTBNdGItM3l3MWdKbUlpdlR6cDRYWE9ta3c3Ti130gHSAUFVX3lxTE55SWxpdGdWbFZwUDBSWmhmSXFtUktoNDhYQzdCaGUxLXEtWl9JNmViLWtuWUQ0V3F5bnRnYmk5eWR3WjVBTVZMMS1XVHlLTUtXZ1BQMGtaY3o2SnFydG5DNDNGcHJXU1dJbnFNZk1Odi1Vb1pkbGRDd2pjZTRkLW5ZTFV1c0hManhyaXBPVi00RlhGb3dpdm1hNFVkQmNwSFFXaVZKUjBDX1cyb0I0ellzbTc3ZFEtRUlCYTZEQnVpQTlBWHczN0ZKbk1DOUxzRW9xZw",
-      "pubTs": 1798555178000,
-      "dateLabel": "29 Dec 2026, 08:09 PM",
-      "description": "",
-      "topic": "markets",
-      "importance": "General update",
-      "type": "News"
-    },
-    {
-      "id": "rss_574091100",
+      "id": "rss_541614817",
       "title": "What will test the global economy in 2027?",
       "source": "The Times",
       "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNemx5b3RFOVgzTzVycFlMRHJmNE84OGJFTGVES0ZpaWhQZmZkQ010YWowajkyNjE0RDRsQ1lXM3UtcG1Ld1RnR1ROMzN4bzlHeUNmbkhBT0I5R2NJeHU4WURINE83bzlsbGdDUGRyS2F2NGtaWm1pcThuMGtCTC1RMkk0ZFMtVnFfY2dEeg",
@@ -431,7 +431,7 @@
       "type": "News"
     },
     {
-      "id": "rss_779520932",
+      "id": "rss_64590066",
       "title": "Maharashtra Government Gives Uber, Rapido Until January 31 To Secure Bike Taxi Permits",
       "source": "Inc42",
       "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOMXo0VGxPeHk0Ty1MWnZ6RWdpQVAxQTdPTUZjUy01VVo0OG1ka1E0ZFg0ZlVtTklKSXJrN0lJRzRfSXFaSnBGQ21zU215VHZ6RVVGcGtkWllaSko4M2xpajg1emdlRDBWRVNvSEJNVTRKUjZQa3FYc1ExcTVJVVNjbFJ2LWh0aWRZR3dmVFlVWi1zTFVLN1Z0M3RWMXlLNVY4Vk15RDhFLVlubmFfbmc",
@@ -443,7 +443,7 @@
       "type": "News"
     },
     {
-      "id": "rss_398505410",
+      "id": "rss_954623221",
       "title": "Maharashtra to make rooftop solar installations mandatory in new government buildings",
       "source": "The New Indian Express",
       "url": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxQaVFnVDhQQnlpOW43VEpVVFZaSDdMYl9uaWJ0d1lBdkFYel9ReUh4RGx0MW9KblE2cXdXR25rbnBEQWlIQWxCajVPUzBIdU4tWGU2VDFvVV9kam1teFdmQkxUcTRNYmtLcE9WdW1YNk1nRFFWVHhqZUlRTW1WdUxlb25kQmpOMmVUWVItSUxLWS1VLWdwWDlWVnYybWRESk15b2l5d2I3cVVCc2xDd3pIX2RpcnZ0NVZVNm03LTlYYmhrQXp0X01zLW9WS041SUhWcVpQQWdqbUtqOU5BMGR0M0V0QdIB8AFBVV95cUxPR1NtSElydlpReVpsY29FVldfcnhMeFZkUVZwNy1tX3RKODRDM1JSVURjeFBObzNYT045M09rTmNQaHRyMG1sYTM2bFhjNXdNZEs0Mk14MXdQUTNmQkpLWWJwS3ZKZHdsTzlFajlLbk5oZnFEY1lpNV9GZG5nSnZhaUwyNXJ2STJ5SG8tRTEwcjdTOC1sTmtwdVd1NDE5VHpaYjBKYTRWdnFHNUtteGNWTXc2NklGWk9vb3NpM1oyWDl2ejNwa2hNOW92N0ZZeUNDRU9HcVpxaXBpdTBpZEc3bUJQa0JNdVZtWUNFTGVOQjk",
@@ -455,7 +455,7 @@
       "type": "News"
     },
     {
-      "id": "rss_175957884",
+      "id": "rss_385542414",
       "title": "After 30,000 simulated drives, self-driving AI wins Innovation Prize in global challenge",
       "source": "Tech Xplore",
       "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE9UQzJyeGIzZ3F1dkJCQ3RUcWk5ZURaV3hjcXJROVpjRXg5TWVKOFhlYXlaT20wVUVKWTJaZU9XV0NVV0l2c1V2MFl2RWt6LU1xOWU3OGRjRnlRTjk4cU9WME1ObkVsa2pRQy1pUjB0Z2otMHY5",
@@ -467,7 +467,7 @@
       "type": "News"
     },
     {
-      "id": "rss_395034603",
+      "id": "rss_211044321",
       "title": "Union Budget 2027: Will India's 1% crypto TDS stay? Nearly fourfold rise in tax disclosures offers a clue",
       "source": "Business Today",
       "url": "https://news.google.com/rss/articles/CBMi-wFBVV95cUxQLVUzWHBkTjBveDBZVEZLdmFmalNXMW9WdVdoZW4tYkRkTk9nZmJEYUNQS29pQ2FDeHBtY3oyNHVwQ0lLT3FLY2E2VXJMb25ORE9ueHMxTUs2TUd5eUJDbnZhNmE5OWtTT2JwMkhzOWtaY3lPRThyTEtXYkh3ZmpEeDVlY0Q2QV9nZ2dKM2JFb05VSDZBS0ZXWFMwdHB5ZHlNWWhTUmNab0d5NldXdVY1ZEF5Sm5IbkV1ZU1qZXRqZXVWQW11eDdGQTQtRHhHN0I2WF9ZQzVoSFBmRFQ5UmRhdjBxWE9FRXdaZ3ZUREdpVm84YmkxY2t5dXJKc9IBgAJBVV95cUxQcURjTHZMbkxZSnVMSlBoaTBtQVNrRUc4LXZOUVpsU0dFcWV1bjl5Qms5WGZlSGZBMjBFNVgtRlRXbC03VlE2OHZKdllrTmc1Zkt5cU9qMHB6QmZrVEVPOHJEMmNCWWpOYXJiN25FOTRPclpURTR6UGZjYkxwdDRja25SVlFXb1FZQWhXTmJYY3BUelh5SEg1V0tCbU12Sk5NY2tjY1AyZlktVDQ4U3RhZzhMOTZRazNQQnVGVnViNVJtV1pNZTAxem96RGpBeHhIcm01eWxhVmFZS2Ewc2hHMFpGc3hBSDJvMUtzSlQwRlplSkdTZVEwcFMzSWVPZ0d5",
@@ -479,7 +479,7 @@
       "type": "News"
     },
     {
-      "id": "rss_533662270",
+      "id": "rss_814453246",
       "title": "Keynote Speech by H.E. Wang Yi at the 2026 Symposium on the International Situation and China’s Foreign Relations",
       "source": "中华人民共和国外交部",
       "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE05akYzN2MySU00RkVJdnk4bUxqM1Y4RlBSZ0VUQ2M5OTB4d19WbTFEX29hQkE5eWs1WGxfQUQ5Yl9xZnJEOFFBcXFvWTR3QXozc1Q0aVpScjNRcUxIVHJiQ0xkalIxOU9JWnNtWWJDVmI0andkWUF5YzJ3",
@@ -491,7 +491,19 @@
       "type": "News"
     },
     {
-      "id": "rss_790374326",
+      "id": "rss_77321864",
+      "title": "US Stock Market Today: S&P 500 Futures Edge Lower As Higher Rates Tighten Screws",
+      "source": "Yahoo Finance",
+      "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQQXNLZ3hyTG9NZnRFZ2xiUzVxTlpHYl9zUHktcHotY2ZLS0ZEQ3F2WWpMb3A2RTYtanBaQTYzSkpCeFBrMVZ5UTl2STJoRkN1UDEzdXY0RWFReXQxWUNiV2ZEZDFZSjFYcXZIT3Q3RktkSXI0TFdyX296TUFvYVNiMW5oRnQ5UWg1a0tSbTBHaDdmZw",
+      "pubTs": 1798549646000,
+      "dateLabel": "29 Dec 2026, 06:37 PM",
+      "description": "",
+      "topic": "markets",
+      "importance": "General update",
+      "type": "News"
+    },
+    {
+      "id": "rss_863959422",
       "title": "1 Quantum Computing Stock to Buy in 2027, and 1 to Sell",
       "source": "The Motley Fool",
       "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxOMWRLWDNQMVNpXzl2aFpHM0pkd1QyUWprNlNaMU1rMlp1YktpcHNXNE5KNzhFUFFCSDVHVzh0SkdabG5HSDFIQ0VEX3dZcFZ4X0FKSUExZDJ1a0hQU09TbEN5S1NmYVQya0FhLW0xbXY3NFktR2ZOQTVqYUpjeElsWkEwZWhjZDhFWEU5T0ZsQTRjYVdhdk5vc3czUHZTdw",
@@ -503,7 +515,7 @@
       "type": "News"
     },
     {
-      "id": "rss_714938432",
+      "id": "rss_617994394",
       "title": "The Dirty Work of Going Green | Stephen Milder",
       "source": "The Baffler",
       "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9RWlRfMExWRE42bVVNOW1kanMzbjR0ZGlVYW1zSGxzcnBDVjE5cHRCTkFmeVhRcGN2Y3pqZGlockIyVHBpQWczcTBTbEVGZktXaWhDVUhSd3VhOTA",
@@ -515,7 +527,7 @@
       "type": "News"
     },
     {
-      "id": "rss_866808427",
+      "id": "rss_586768227",
       "title": "India's AI moment has a price tag. That's good news.",
       "source": "The Times of India",
       "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxPWU9FMTZyM195RF95UV9fSVJhV0RTU29wUGdDX3RfZkxfM0Y5ZTdJV3o2Y09UQnNYY09oSnc1c190aEhybDlsZEx1Q2ItSXNrUlExZHVIaEZsc0JsTU9pQ2lubEY3QTFha0RTb2w2T3ozRF9OT3BsZzRNX0t5Y1BRZFp6ei1JZExobXE2SG5BdVlxd18zQ2dpZzliRUE5MGdWQzBTc1hlVndfSUc1MnRMYUdhMTVTSFRkczFXX0JUam9rYmVDSXpMS2xKdWzSAdIBQVVfeXFMTWQ5UU5kaWVPckQ2WUw4bDhMUFp6OUlqRWZtX3czUUJ5am5KZW1RVjVaQnhnREZ2dmFyaHJuTmZZRmRfdkdlNXBORlJwb3hUOVNjYVBoVUdwYzJ2eXE2OGhXZDBFdTIyeW83ZHgwRzNOT2lJZkgxQmc2WTBGSzlKdGkxemJWcVJmak1rNW1pYUYyM242cTJXaG12X2RWTGRTVHREY3cyNl9ZdXgwM2doYURpN3FtQzROTnl0SUVvZ1NYTlREUWdWRV9QQ0s4aW56blpB",
@@ -527,7 +539,7 @@
       "type": "News"
     },
     {
-      "id": "rss_385513819",
+      "id": "rss_17536462",
       "title": "Spacewalk Begins to Complete Pump Module Installation on Station",
       "source": "NASA (.gov)",
       "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQZ2lRZFRXcHZHRnpKTGY2VE9KQ2hhUnA5dzd6aWVEbTRoRDd6N3Bfb0lIOW0zTy1WN081b0Y2THpMaVZPZWlvYUplSTBKMy1BU2NkcnVGQVROd3VSTVRrSjFiSTZpV0VhcnNoLW1zNUlzWURKSk9aSDJFX01HR2ZiVlN5TENHdDVieE80TVc5RE9KdUo3VXJ2emNLZWpOalJlcl9MZVFEM05VSTR3ejJrbTUydy0wdkk",
@@ -539,7 +551,7 @@
       "type": "News"
     },
     {
-      "id": "rss_244618432",
+      "id": "rss_96142407",
       "title": "Ojanvu unveils cloud-accessible, room-temperature quantum computer, seeks $2 million funding",
       "source": "The Hindu",
       "url": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxQU2dsOFpaNWlWaTdNVUx5NTFYY2Y4TFZQdWJVeGpwaDZKZThQNkNFRnVBUjBQblBwY1JOME5nWWcyZlNkUzhhbTNRRXNyeFJsd00tV0QwVXlMRFNGS2NqVEQyMDYwclVlQ3NhRzBXejk0OUpQY1prd3ZrVEVlSndqX2RZWF9fTDZ5ZTRUcDZ6WFNQTl9Vek8xckd1aW1lMzlqNldRLUtlYlhhcGQwUVRzdHBONHFaTHRHOXdycUl0RGxtUmRObnp6VVlUT0I3V2VPTlVPWW5QWi0yUC1wdWVMbVNYVFNzRWfSAe4BQVVfeXFMTjRaNVlsZ3RRUlE2Zk1GZGhZNGhHNmFUeWJYTzFmQ1hrcnpzbzgzNEw5X0M4c2hMZzNXd1Vnc1pIZnV0bGpZTVFaU2RNYk80emhuWF9uQ3hBdWV5ejRSSkc0dDFMT0lpRXluQUxzUjM2czY3YUJwMnZCOU5zU2hCU2VINFhQaTFOR2dxOVlfQXVFVTJJZGZvekxBZ19xU0JSa3ppeUkwa3B5aUhJbnpDY0pVeENxVTdvaGZzaVhBSTFMSXRLNEdmNWNkZDZUNjE3NW5DcVBIeUlIcUtYOWp5dUIwbGQxd3VTQXlpOGRfQQ",
@@ -551,7 +563,7 @@
       "type": "News"
     },
     {
-      "id": "rss_212685927",
+      "id": "rss_495190591",
       "title": "Can rural India become the next classroom for business leaders?",
       "source": "The Week",
       "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOUVNET0xpM1JqalJFQnBtQTd1ZVJNNk1zNnRBa25tbmVIZmtlN3Q5V1NYekdZSW9oUWQ0VTEtTk1pZmlucVlubHZPUW5hVzZJcmpzYXN5V015OHpjcUtqblVoMUcwaUMtX2dKNmZ3Rmt5UTEtR2gza0N3eV9rTW4tSHFjZlg0LWRnVi13S1dYd0JCcWtwMVJpQmtBRjBFNXFhME1LcUI1TURJNkQ4ZFFQeXNLYnJtZ9IBuwFBVV95cUxPXzhJNkxKOTMwYXlQTzRrNU5fWmhFR21ZRTdGRHhMQXoyc1ViMmhDd242S2VEVnJzLU13Y2lvellsellBVTJTa2wxbG9wXzl5bnFwdHlOekw5VkxXaU9HY1RmaG1TN3pLSDNiNnllaHZnSEIxUnlFQWhSdWZCTW4tbXc3bzM5R0s5SVBtMy1SVW4tcnRmSXdURC1XNnBvdHhzNlRERmtLNXFQMGlpM0F2NFYtRGNIckx3ZlVB",
@@ -563,7 +575,7 @@
       "type": "News"
     },
     {
-      "id": "rss_431560592",
+      "id": "rss_712661795",
       "title": "World Affairs Council builds on Dallas’ international history",
       "source": "Dallas News",
       "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNSFVSTEZjWHJYNXdFQldWX201UEpHX2J1Q0pfcjZnSEdFLWJDMFQ3VWhkc2ZMQ0dqNTBkc1FTQkY3WHJGZjhYVHhXbENVbjZUUHNKN0JHVWM0bllRWXJkTy05X0h0b3RlcWxkbDNfaGR0WldaOW5lQ3ZKRVBvakpRX20zaVhRdWZfTDkzbl8waG9yTS1za28wMTdYazUzRk4wb0EyNUpMZ0JMUmxUMExv",
@@ -575,7 +587,7 @@
       "type": "News"
     },
     {
-      "id": "rss_589995214",
+      "id": "rss_885801022",
       "title": "Patole targets Maharashtra govt over crime situation, drought",
       "source": "ThePrint",
       "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQRmF5SkRqcVZPcEg1Zk9JRFN2QVZmd0ozeUFsaXpkcU1vTU0zTTQwNVVWWV8xU3pZbUoxanpVSkNJcEtHSkplWVFNTlVBTnNGVDdEazBNWUtnRnBkMExuV05WWTJKSEI1SjZuZmxQdGh2WDFaamotYVR5NmtENmZaM0Y5UFZFcXNKS3AxWFd2R0Rldk5SekU1NkRfQdIBoAFBVV95cUxNcWVLTDBCRHQ3SnBnYmQ1dnMxM1Q2ZkhoNi1tdXc4cTdUWEFPYWUwSnhtWDdDZy1HSU9Cay1jZzlqSE5RZUxmbG0wdldxR0hfYzJ4RFhEcXZFWURkYUNLTmtsUE5VVTAwSEhrVk12WUNLWmt0ZmU1MWZNcnYtalVJZ0NRaGhzcWRFVmo4ZVd3NWs4Z25nYkp1NzV4QXc1ak5z",
@@ -587,7 +599,7 @@
       "type": "News"
     },
     {
-      "id": "rss_430248187",
+      "id": "rss_641089610",
       "title": "Rising oil prices, US bond yields drag Sensex down 337 points; Nifty ends at 25,275",
       "source": "Telegraph India",
       "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxPSklJOEpFSy1Ob3pXSjM1ZHZ3UEM2bUphR3RRRmRmLXFwSjNHNWY3dllLUHJIalhRWXJPMVVtRzN0V2RXOUU1YlJVb290YmFyV0Z2LUw0Q0o4YmVqVmpTcUdQLURnSFY4X0w4N3RfMFpzVWJtczJhZEZtMmc2QjBPOUNNYlRfVVM4bWtqNXF5Qkd0ejgzdVRqdTNaVHFITFEyWXZ2UWo5dW5XQTE3RjRLM3pGWUllWjNhT1pFRmE3eEVkNjhoOTdIWnc2RHLSAdIBQVVfeXFMT1gzUS1tNzVtcmhEVmJ3NjRqbWRmMWFTcHFyM0hSMDJhMnppVXlIbmk5eU9HaW5WQ1dUbXRmZ1VHcGN6czZDSHRXYTJvcDBoeGVVM2liaUx5VjVvVHR2N2dsbVlpTkg0OFhwSC1fWUx0Z0pldjdZVkRrbHVMTDBhV0FIS1hpNEMwM0pDTDZCaDEySUIybElBSmVNdHdmV19iZjNILXV3T00zbDhCWHA4d29ZNEhidVBhY0VrZ0dFeFQ4R0Q4YTZPc0s3NUlhM3NNTXBR",
@@ -599,7 +611,7 @@
       "type": "News"
     },
     {
-      "id": "rss_741877120",
+      "id": "rss_351583769",
       "title": "Public Spending on Health and Education in India: Jobs, GDP",
       "source": "StudyIQ",
       "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxON0N4QnlJb1VESmZoZXJLcEc0UHJkWS1GTV9ZUzRKSDAwMXhxVl9KNXVsTy1VV1JVdkdBYS01WkstYmRRLXIta1pMTnpHb09VOFhXMVUzSGh1WlE0OUpoNE1BdWVDUTQ4cjYtMzdYdDBBUXhNbU13NDFENXJUT0syVzFlbW1KdFVIbmc",
@@ -611,7 +623,7 @@
       "type": "News"
     },
     {
-      "id": "rss_945241387",
+      "id": "rss_521882628",
       "title": "First TReDS ABS transaction operationalises Union Budget 2026–27 announcement to unlock institutional capital market liquidity for MSMEs",
       "source": "ANI News",
       "url": "https://news.google.com/rss/articles/CBMimwJBVV95cUxOLWo1cTc2MVZyQUZzdVJ3N3AxQWtWZTRxXzQyS2tGc2diekNYV2ZkSUczZEM0dkZXRk5HRm1CaURpUnpYcHJka3JZbk52cEEybFJVbnJheDFITlVDdXh1bnpYQnRPLXBBQkZhX1h3ME1xWVA2cld3UWRhemQ5SnlsVE1RaWdUNU5jMlpjRk5BLUhlZWlMX3Z3cDUzYnVONDJvMlhuWnpCM0xHWUNJRU13Rml3STR4OE5vdkFDTmxkRjBzVXFLdkRnaWRreDY2VFBhVXRvUE5RZXN5eTYxdjJTd0pCb2IyMHZmXzhsVUlKNkpIdWt2Rm9GVld0Q3o0Nnp2YTROWnFkWFRvT05RMnI0SkxaOFlSbEFQNTRJ",
@@ -623,7 +635,7 @@
       "type": "News"
     },
     {
-      "id": "rss_834562168",
+      "id": "rss_711500837",
       "title": "Error-Correction Method Cuts Impact of Atom Loss in Quantum Computing Simulations",
       "source": "The Quantum Insider",
       "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPZ1BUbzltOE5iY1hkSmhBRUhtNUlrdzYyYlFMRktyOU1NNjNSajdoS25lM1ZxeEJuRHVGOG1wcC12YzloM1ExVjN4R2ozSFV2VHZzQ0lyM2VsVlV2bFNyeWVBR2tCMjhNbWNnYVcxNU1ySDJuRlBHMmVYSnJLTk1mWUJWY0JZejBhS2xFRnM1MHYzV3BZb1lPbFRpWGZPQzdKUGFnSHFTMU15eHZtb24yeTh6Q0NiSzhrekl1b0ZnSDg",
@@ -635,7 +647,7 @@
       "type": "News"
     },
     {
-      "id": "rss_42837200",
+      "id": "rss_567329698",
       "title": "Artificial Intelligence: Rethinking Human-Centric Benchmarks and Cognition",
       "source": "orfonline.org",
       "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPa1dSa254eXp5cmNwYlNJdXlQYzFwbFZ4ZHdpOTF2T2piZDV6NUxyZFVOUGJBNXBLUUxNaEhkU0NRSEZua05pUkJ6YjVaMVJxeDF4MzlQeDZVQkNDY1FNWHRrYnRDMHVoZEdBY0c2cFhQajd6THZrbHE2dXJkSHRjeGpWTlNaekpxWDVYcGgxREZ1bU94b1F4QW9rZDY0M3U2REVkSGxUUldiSVJmOTBMMXB3",
@@ -647,7 +659,7 @@
       "type": "News"
     },
     {
-      "id": "rss_57190256",
+      "id": "rss_906430468",
       "title": "Defence Budget 2027 Near Rs 10 Lakh Crore? Where the Money Could Go",
       "source": "NiftyTrader",
       "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE9zVmNRSlRsSkgtMnNsYjlES2ZhS01sNkRuc2ZycVFvM0UxUnFyREZGN1l5S0xwYmt1SHpoLWNSVTFSY2dDdUcxb0RyeTZ1NXd2SEdFcG1meENkVGdEODZfTHNBVEdhQQ",
@@ -659,19 +671,7 @@
       "type": "News"
     },
     {
-      "id": "rss_90196632",
-      "title": "Coca-Cola India FY26 Results: Net Profit Falls 14.73% to ₹524 Crore as Revenue From Operations Declines 3.28%",
-      "source": "Kotak Neo",
-      "url": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxQM2FZR3VKTGNMRHR6VVhNVTJjTlNaZENNZG92OHA0Mi1RSXU1eW9wRks5M0l2SGx6WXlyNjEyRDdUVmVBdWZ5bkdxdWJZOUljZkZiMnRhRU5oTURMMlRaSEgzX0U5Z0Z3a1hVS0Y2Y1RmblE5dGRGb1Bjazh6Rm1yRWV2M0g3X1l2VXlaTVJlVW9RdllqbnVMVjNqamNzTXYxcHdxV1FzMXUwMDFlTGlsWTc4bUFobGJvNFBIZ3pVSHJBQXpLNnYyak1sOUtJaEkyZ082ODRLTE5NZzNOZHJBZlhyUmlWWXhfaFl0Nl9nMEU",
-      "pubTs": 1798533003000,
-      "dateLabel": "29 Dec 2026, 02:00 PM",
-      "description": "",
-      "topic": "business",
-      "importance": "General update",
-      "type": "News"
-    },
-    {
-      "id": "rss_605086181",
+      "id": "rss_302541445",
       "title": "Indian Stocks: 10 Of 11 Headwinds Have Turned Into Tailwinds, But One Risk Could Spoil The Rally",
       "source": "NDTV Profit",
       "url": "https://news.google.com/rss/articles/CBMinAJBVV95cUxNLTJUR3NFbEhMeEVGMVJHWFRjaUhZYWFUXzUzNTlKRW5XVjhHWGwySzlSNVpIbHY3Mk9RMklvMERSQXh3U0lYMmdnWXdic2lBLUgxVUhSbldnWjdjMk5SV3V5VzA2cWJQdXVCYUhVSElJRXlmNE5PYTNfQUxuVndDa2tVUTJmY0dYbTloVS1TR1VLUlY0OVE2d1g4RVk2WlFFZ3lua29iSS0zanRRU2l4U2tUaTdhN3V6OHdoMU83ZFcwQ1BQQnU4eXNidWZHQk5vcGRuTUZ3VllHbDVWMXNZMkVqRXI3ZWlTaGRTbTlHLVpEWTQteko3T01Gc0dkaU0tZXRJUklEVHlGTF84V29ZVVp0NFdaQlhpUHFSYtIBpAJBVV95cUxPRTMyNXNKU1M0MHlLeTNDdHNXYjZ2eGwwU1QyaE5fQ3U4NWVuODFZR0ZQWnVhQVd6UlR0a1QwNmlzQ1R4dXlHc2c2OXpjUjNoMFU4ckdheWRLeTF3MldyVnJiMDFMUUtJN2hMU0hkbDdxM2JkWmxISlZhMXZVYXRRdVFJVnRQYW1xdWIyV3BEMGh0NHp1MkZxUW5iek12MWYtMlpYUVYzN2xEYkljT0JFS1p6VUdKVW4zcnkwbURFcTJXYUg4THZnR2VSb1k1Qm9KT29Eamx0T1ItWXZZT1laTXpCUWREVV9zV2FoWkd0NzNLWmxQQjRzRkpVdm1vcWlkTThMaWhITmlBUUhiZEtlcnI0N3JEUXhsOFNMZzQ5b2s4cFNq",
@@ -683,19 +683,7 @@
       "type": "News"
     },
     {
-      "id": "rss_402434988",
-      "title": "RBI's Guidance on Responsible Adoption of Artificial Intelligence in the Financial Sector, 2026",
-      "source": "Nasscom",
-      "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxOR1NfVkZraGQ1NllwNFFfY0tNOWFLRjZMdldGMzR5T1R1Ml9jUEdaRW5YZ2FmeVc1azNlV3hpako5LUNoeGtLWVd5YTlEdU04MDJSQkRHc3VBXzAxVjRGZGl4Z01ZLWxZSEM4UHRGck84SmM3RVl0NXdHd1lWd0UtWUNzVk5CZXF3dGhuSmFWM2ROYVdYZzNfbVBkU1R2RDgtTXEwWmxQczY2ODM4NElhdXhrQUJEbmlVZ1BxVWhIRXk",
-      "pubTs": 1798529611000,
-      "dateLabel": "29 Dec 2026, 01:03 PM",
-      "description": "",
-      "topic": "ai",
-      "importance": "Important",
-      "type": "News"
-    },
-    {
-      "id": "rss_936199030",
+      "id": "rss_296274291",
       "title": "Schools Can't Force Students To Join Religious Celebrations: Maharashtra Government Issues Warning",
       "source": "NDTV Profit",
       "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxQaTRUdWxWZmxaTnk0SHZkVzk5WkRvNnFMd3FaaDVsTHJYSlZ2cFJ4eDNPNkF6LW9pNm9VOE5vTkdyMDZ4V1pvNUd4eFBnTXBGdU1QNEt2eVFZX2h6Y1FrU0NCWkliRWxKN1JxTWowQUxNUW90eE8zZ1VDS0ozWTY2WmhoTVJOLXhtaG9OZ0JVOHc3UTlMd3FjMXh5cWdmcjJBa2JYV1lRWFJialFiZHJOMGJnNXFMbXJqcG5MQlRFalM0WHFOdUdfRmt2OTBmNkFsXzZUZEpVNzlJVzItRnc",
@@ -707,7 +695,7 @@
       "type": "News"
     },
     {
-      "id": "rss_252874242",
+      "id": "rss_545556535",
       "title": "Ukraine on track to connect most renewable energy in almost five years",
       "source": "The Guardian",
       "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQUXFtR1lUaVQ0UDEwd1dYMWYwTURZcHhjNV9QeGtwUjYzQ2tZT3JkNmFfSGJtV0JTVGM3YlNlTVhpNERZLWEtYlVWbHhxYmZmS3IwNGtxRFdLd1N6cGQySFVTU3ZZVzFSMlVLX0pyUlBjcmQ5Z2VOZUU4SVRYdmZHMG1JZWNvQnFocjFsZU5LQWpQdlltX3I2ZQ",
@@ -719,7 +707,7 @@
       "type": "News"
     },
     {
-      "id": "rss_95607300",
+      "id": "rss_672761652",
       "title": "GACL Expands CleanMax Renewable Deal to 299 MW",
       "source": "ESG News",
       "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBlU053Q1FveE9Bd2VkQ3BEQmU2Umppc3k1UzNZNTYwWUlFMUo3MGVBaFhBSDNlcVdyUXUwSWFSRktFYVd2di05clVNRGNqWE04aEZrSnZ4b0FGOUVaRmQtV3ZoWkNqX2FVaFNyYg",
@@ -731,7 +719,7 @@
       "type": "News"
     },
     {
-      "id": "rss_692805996",
+      "id": "rss_357455745",
       "title": "Maharashtra government rejigs Mumbai Police Commissionerate after 23 years; creates 15 zones",
       "source": "The Hindu",
       "url": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxOMVZiLTBUbGtuTjN0cVgwQm5MbFJ2ckN6bUFHRTliTHZjNGJOZWF6N2xjbE5OODJnOHVEUDR3dWprWU9IZlhPbWpxblFESDlMdkVlM1FYd3Jxd1FuTGdtTGlNUGlQSlhnOHQxTnJaNUY0czZNVUFmcFlPazBILVBPb2ZtZ19iR1plTFgwOExfcjl5cUtsYTNDbENqM1I3ZWVQUVE5Szl6TUV5V2RuSUZ1alhsdXVrcTVhNVhYYkdsNnJfREt3ak5Ib0lSVi1IMDBKTlZNOXpkM2VYTnp3VkhOOGs5dFNMUXpCMWE5V1dISUNSUEpE0gH7AUFVX3lxTE9Tck5EeWtQdG1ncGUtTFNxRklhcF9NekF0ZnlxYWNqV0dGV2dRUWlHbGJOMEN4c05rYWZUZkxhOXNHbjFDYUxEU1daWGVTU1ZLa0c0M2RudlVHU2dLcnFqY0Nyd2R0ZkhVd1FHeGdRczZQN2pBSXJmNUxKT3ZmejdheDJGY01LVkhIQnRWUW9WNEdXM0ZSRmV3X21xeHJha28tYW0xa2JuQjZwYXNWQUp1VnpTUV82OWpuRlNtY3EyVS1zM2d1ZEQ1TXo0SkpuZVJ0Zk1YSjRIaFJkMFhhbjNERkc2WDRFcEtYVDA3ckdVNzFBX2hTTjhRMVlJ",
@@ -743,7 +731,7 @@
       "type": "News"
     },
     {
-      "id": "rss_144014379",
+      "id": "rss_167396752",
       "title": "A timeline of the turbulent relations that preceded U.S. attack on Cuba",
       "source": "The Washington Post",
       "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNWVZieWcxOHlPaU1NMkFFTGpxMVhKZU9jQ2VYRGxEcHJta3oycEJZUlNjNGJ3UDdXUnlNOHJFdXFicmpyeWF5MGxzOEs1dHZzXzI4Q1VySmpXT1N0b054b0drSXpQelplVTEtZnh0aXg3VVRaNUpieFZLSTc1Z2tSdUwyc2VSSUNSWHRBU3QxNkg3UWZNVUlGeGJrM3VYQm5JZVl6V3VJQ05hdw",
@@ -755,7 +743,7 @@
       "type": "News"
     },
     {
-      "id": "rss_555969573",
+      "id": "rss_20860763",
       "title": "India’s Environmental Year in Review",
       "source": "IndiaSpend",
       "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPMDZNQ2tZZU5Iai1OcjhNMW1Xa0ZRS2FULUwtdGRMcWU5NVpOaGREUGVoZGdtSTVZM21xQ2E5SHdCV0wtczdyaWJBUnZqMlZkNUJCTndlQkUzTHB4NHhuaVBxbkN4Sm5hTXhfOU1xTGlwcXlwOEVnVmJqRjlDUG9JRmxrQWNXYU1zSUs2RmJ1RUFTWHE1LW5NMmF3aEQ5U2xaNGFBdG1YbUE1NDB0T3c",
@@ -767,7 +755,7 @@
       "type": "News"
     },
     {
-      "id": "rss_409384089",
+      "id": "rss_495804243",
       "title": "Energy law is now at the heart of constitutional governance and national security: Jay Cheema",
       "source": "ET Government",
       "url": "https://news.google.com/rss/articles/CBMi-gFBVV95cUxNNklKbE13djlKUmFhVUtzN3lLc3Fxam50NnpTSkFCLWRieGp5QUZZdURmVzdUN2F3UnB3NzhWemVhaUxQaEhHanZQc2dkWnF5WVUydC0zUFJ2X1ZHdUpzTVJ3RWREcmJ5UXllT25reG1QVzFpR0hvX0c5Mkl0NmR2VGhiRHVnaWlBQ3c2MGkxdmF1VzFISmlyT014STA2ZnM0TUFIVXktWEk0aFh2SjlCZ0tIMGZzbkNIaG5lSk5uU193RUtwOUxtc2Juak50eC15c1pUemI2TC00YWk0cVlEMmxoVFhJZXc1SnlGZE1CWmJORHhiemF0UURR0gH_AUFVX3lxTE82Q1V2MU1STGRZU0ZucVkxcFRkYWloV3pJN3A1VlZRQm5ZQVZfclI2a2hfdXlBcWRpdkRwaW1pcTF0ZnBZbEZtSkltUlFZTDd5MTJSZElwT19pT0RUc3VoLVRObnNYM2FRY1FhaG92QU5TeXMwRHhIdVY0TDFvQmIySHpQakphRE9ldnlpS0JvRS1DV29tcktlRGxaaS10MUhIUUJmcGdtc0htUjluak1nMnpQdlcySVJuOV9XTG1MT0MyZ3FQYi1vdnlmT3NmSlJqYUtJQ3BiMDNuRGpvZGl4M01kRndVQi1WMTBiT21wWDkyZ1dlMjJzWGJxTGc3QQ",
@@ -779,7 +767,7 @@
       "type": "News"
     },
     {
-      "id": "rss_790908448",
+      "id": "rss_1414008",
       "title": "Budget 2027: 10 biggest expectations income taxpayers, investors and homebuyers have from Nirmala Sitharaman",
       "source": "Upstox",
       "url": "https://news.google.com/rss/articles/CBMi-wFBVV95cUxON0RvejZVdXhnN1lHVkNFQVNDdGF1dm5HVW5oaWhzVC05UHUweExtVWNGRWppZU1EQk5qNUstNlItZzVpcjdNLUNFdExhOXVHaDByUVl1cWhSdmRKMmM0OTRmejM1cURXM21uc0hMc2lwWDktZWYzOFh0T29tYmtzRl91ZWduVjFFdjdobno0MG1jYk9NSEhEZHcwdnl4MXFrSVRwenctcW5SRTd3amV2bWJyRHM0UHZJalkyNmczOWxEM29OZzRUNWFzTWFEMG1qbWlBelhqcWpCNHoyM19RVFhMQkhxdEtxNmZqVTN3WjZxYUVlLVVCTUN6WQ",
@@ -791,7 +779,7 @@
       "type": "News"
     },
     {
-      "id": "rss_786743344",
+      "id": "rss_29033652",
       "title": "India Union Budget 2027-28",
       "source": "kpmg.com",
       "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTFB6ZXl4Y3pSVWo4ZlRtN0l6eGJtV0g5ak0wdzVma2JUdDdxempuaVZONXRaTElHQmo3VklfWGhFTUpkU19Kai01WXo5b1dpQk50YWZWV1JYUHM2aFZNUGtWNkhpS285WXdydElrLTZxMGRhM0t0YWc",
@@ -803,7 +791,7 @@
       "type": "News"
     },
     {
-      "id": "rss_841111084",
+      "id": "rss_648566089",
       "title": "How Local NGOs Successfully Secured International Humanitarian Funding: Real-World Case Studies and Lessons",
       "source": "fundsforNGOs",
       "url": "https://news.google.com/rss/articles/CBMihAJBVV95cUxOUDdacWNSZEJWNDdXYmJLNUw1SENMMDViOFNiQ2dvLTRGQTZMcnhCeVBMRHFYbU9TS3hwRzFOeFFhUXcydWpqN20tc2JrZ1l1WGJwU0k0ZjhmMVRrb0tXTnAyLS0xX2F3UW9GQk81bGliNWRteFlveWpwSkttTFl1YWJwdTZpRVFwUXY2WVcwTktLVGloaXZMdWNUeFZJVG5Bd0Z3b2tvTHFXMzlJVzBfX19DaW1vVzRIVHdrUUNjN09FT1dBYzRnTGY1ZUFKdUoyeDVSYlRPYzBoa1htU1Z1RV9HYllhU1hDNjBEaWZOYzlvN3AwSFFWR2s5OExBOXdpbDRVT9IBigJBVV95cUxQZjFjbjZGMHk4ZnhWUVc0TXRLWm9XdGlmZ0JiYjlFX2FHcGtmV2t3UkZNWkl4Q1lETl92QlVtVkE0NFFiUlhsajU0Sk42Z0V2MExwMkFZQmRSVXM3R2NsMWo3MjRLVl93N1U1UTFBOWU2MDlnNVY5WVdQdUJKZngxZ0VPVkZxdUR6R2tadHZRV1RRd2VyTVFpakxOWTJxRjJBNlJ3TXppd0o4Y2NJRVU2bVJjS1k3eGhvbDMtdEpWREZoNkpRMkt3MHg0alBpUVlsek5pRFNrZG9ZaldaeDgxaDA0UjhVUVlUUHFHWmpEakJ4QTZxYXVsQ3ZJMGZMRzl2Uk5aUDhieHgwdw",
@@ -815,19 +803,7 @@
       "type": "News"
     },
     {
-      "id": "rss_653712119",
-      "title": "Stocks Churn, Bonds Fall in Run-Up to Fed Minutes: Markets Wrap",
-      "source": "Bloomberg",
-      "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxObW5ScWRHSXlYcDlyVkFCTzRERkNQYzlDeHJqa1o2U2dlTENfTWVoc1FINkxDVF81a0cyUktPTWZnTWdOM1pWVS1oUWo3dVd2VE1qaGlFdjRJSE0xdmh2ZzlrQ29VU3dHSXZEWTA5UnF4ZWxfcVBORDRHUjZIX196QzEwcVBUQ0cteUhuQmxheU53ODVH",
-      "pubTs": 1798496220000,
-      "dateLabel": "29 Dec 2026, 03:47 AM",
-      "description": "",
-      "topic": "markets",
-      "importance": "Important",
-      "type": "News"
-    },
-    {
-      "id": "rss_144440941",
+      "id": "rss_645687635",
       "title": "Watch: How we got here - 7 moments that explain US-Cuba relations",
       "source": "BBC",
       "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTFB5NXVYSUxXblhSZFFZaFVOYTRwTkZZVHFHTVRWc1gwQ2lGQTNSOHhiaEJ5eDNNU3BiUDZjNDhsaF9RNmhLcll0dkdkUGdCN1RHbnhOQXRZLUk",
@@ -839,7 +815,7 @@
       "type": "News"
     },
     {
-      "id": "rss_795232304",
+      "id": "rss_929718949",
       "title": "Global Summits to Watch in 2027: A Reorganizing World",
       "source": "Council on Foreign Relations",
       "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPWDhxSnJrTDh4QUlCQjJTM05neVhwOVB6RHZYWlozTzhndzZZLWdtSHNDSDZZbWgtVjIzU0g3dXdpTGt4TE9zeWRYUFNDTEsyTjdNSnl1VXRJV0dnTVYwa3lWZm1FUnJxblBva3k1dF8tZEJDMTZtcE9sdWpYOS04VV8yYmw3NGVZ",
@@ -851,7 +827,7 @@
       "type": "News"
     },
     {
-      "id": "rss_819669276",
+      "id": "rss_440544419",
       "title": "India Post and Maharashtra Government sign MoU for adoption of DIGIPIN",
       "source": "Press Information Bureau",
       "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE03RDFhT1lRSDFPb3FyVlBKTmc0TE16NGxuRV9haldhNnZMMGRDSXZ3a0kyMGZEOWQ5QjB6enBiYjlQLTFRSHZLVGRBTHdyOGt2V0FiNFA3Q1ZIaDNIczRGRlh4NXQyb1AwNXRhVFp3a0pKdWRxdWJiU0Rn",
@@ -863,7 +839,19 @@
       "type": "News"
     },
     {
-      "id": "rss_981523988",
+      "id": "rss_160504025",
+      "title": "India news: Cybersecurity incidents hit Indian banks, raising concerns over financial sector",
+      "source": "DW.com",
+      "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNNHlQN0U1aXlCNGFFYm5NaGxsckZjcm42VXZxS2FUZUJsTW5EUFI0cFAteWNmNlIxNko1QU9KT3ZWQnhOeEloSlkwME9wLWFqa0J6Yy1JUHA4cHhtM3pxVnROb3o4TjMtZnVWelpyN09kejU4U0ZzZF9KRjlsek9ScHV0N1ZacXZYREh4YzJ0U3FhWEpOUm1BaGtCUQ",
+      "pubTs": 1798454267000,
+      "dateLabel": "28 Dec 2026, 04:07 PM",
+      "description": "",
+      "topic": "business",
+      "importance": "General update",
+      "type": "News"
+    },
+    {
+      "id": "rss_876679410",
       "title": "Spirit AI CEO Han Fengtao on Robotics, v1.8 and US-China",
       "source": "AI Magazine",
       "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNS1VYNlBqRlVaNVBlTEUxSG5YNlQxeThkYzVjOXZscGl2MW1CMnplT1M3N0d3eDVtUG5ISlVQWTBveFFsS1hfazNjTjRieTQ1TndTUThBWlVxZGV6RzZiWlZRdzkxRlhiWWsza3ItWWxLbk4yNDhLal9OekQ0Q3BpYlkzUWlLTUlUdVhXWmpzMWJQSDlBVWd4X3d1ZmN6MFhMMjR2SWZqc0IzT01xNldzVTQ4SQ",
@@ -875,7 +863,7 @@
       "type": "News"
     },
     {
-      "id": "rss_12999507",
+      "id": "rss_990767271",
       "title": "India's GDP growth seen at 7.5% in FY27, retail inflation at 5.3%: Ficci",
       "source": "Business Standard",
       "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxPQkNQVlE4bVVOWWY5Z2VWVVJCcGk2RkNNVE5Obl8zMTdmbjNaakREMUlRTzdXWXFnQ2NMVTRBdmY4dE9hc2hraXdnUjIxYUIwQ2UwVGFhUXVFRkJCc1V4dmtyTzFLci05UlFuRW9lV2owbG10cElqVWpMM2pDRzBVQ0lpSDgxcVQxZXpqYzlUYUo3RmlkQkxTa1ZiSVN1UnVzbDlMMEJOWXVIbG53WUx6YlNyLV9wajlMbG9nZ0tWeE5IMXpxNVd6SmliRHhpMldO0gHWAUFVX3lxTE1yRGotQmVVdnFCM2lrb1llaHl3VXRqaF9RRFVkb2ZpNXA1bzN6Um1na3Zwd2pjcjI0MHNjdEFfSldKcGk0Y1B2LU5xOWhGTERjR0V5STFmUC1LLXNiS0NobjM0MEM1UmpCSzc5UHNsRF9CVU5RNlFMc2d6R3lkcFZYcEUzb3F0T2YwMVpuUWxhbnZ4RTNULW9KbUhUZGNDcEV2eGFGei1kTW0xc2hjdTh5U1dpMkM2a0lwMUdLa2RMbHd0ZEdHREFQVU1hc2hWb1o2T2F1YVE",
@@ -887,7 +875,7 @@
       "type": "News"
     },
     {
-      "id": "rss_712404805",
+      "id": "rss_286504669",
       "title": "A year in protest: From NEET paper leak to tribal rights, what brought Indians to the streets in 2026?",
       "source": "Daily Pioneer",
       "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxOVkZDNmRRUzdiSWp3eUZyRjRkWDROOG4tbmNRQndsLTYxSFFBUVQ3M2FaRXlkYnN3akwyYlpHT0ZSbzlxM29sU2swb3BSRG9zYmozU3c4LXNZU0F1eF9Qa0VyU2d5MjZDNkZVdGQyUlItYTdNX2g1ZWNrSVUzQ0xYOVgxMEdneEwtbzhHSm5wMTZwRnFSZVROeGNzcWRWT0ExalBNZGRTRWc4a25xTTI4Yk9rRS15cnhOZXM4bkdrbDFTM0I0TWJVZXpR",
@@ -899,7 +887,19 @@
       "type": "News"
     },
     {
-      "id": "rss_407523760",
+      "id": "rss_335159183",
+      "title": "AI progress must be judged by real-world impact, not model benchmarks: Satya Nadella",
+      "source": "ANI News",
+      "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxQb2p2QWdXc1NrT0RoMTB1bTB1OTlJaVdtRnRCOHVVbnZ6WERBOVQ4T2Y5RVV3WnVEM3ZvWU1yOWVzY2dPSndYVWN0Ry1abWtsSmRCTEVVSDNrMmc4U2dPeGFZc2otS0Zxd3Z5MUZPMTBjQzVBcGhlMUhFWUVKNVJ0a0t1akJQTG1oS2hPYTY0bmxkVThGbGprTXJhMWtoWmtiUk5SbUFITnpXMExIYk9XSWhwbTdCaEZpZWNnVElFWmxSbUFCUHB0cEd0TDNyWjg",
+      "pubTs": 1798423860000,
+      "dateLabel": "28 Dec 2026, 07:41 AM",
+      "description": "",
+      "topic": "ai",
+      "importance": "General update",
+      "type": "News"
+    },
+    {
+      "id": "rss_910932034",
       "title": "From classrooms to careers: Why 2027 will test India’s education outcomes",
       "source": "The Financial Express",
       "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxPcGZOODJDM21hbkFoZDA4YURxMkZUanNnOVJMMEQzQ1pxUmxQMms3TTJWLWZWWTVlU0p6c1hvV3ltVThHM1Q0U0VfRmRxbWI5TWVDYWFDRjU5OWxhYXlWU1ROd3k0WExVNWZDb0czWFpQNWc2bG12clMyd1AwbnhhZWhkVWppZUxZbUd2bl9oSGRiZHdUSEppeGlJUzJiUURRWlRhNlJJcE14c1JSTzdrV2ctLVM4dHBRZmV5aUxnY3pZOHZZWm0wSnJxcENieVVF0gHXAUFVX3lxTE84S2owbkNSQmxkcUJ5OVk1MW1mTFppVmZidzBpZ2p0ZUR3eEljbmptTkRzNU9lTk1EaERPbzFCN0Q2bXZfdzFTUXVyYkdqWDNyMjluZjRNYXhjaXpjdDRLZ3gyMllnUTRZRmFWNGRQWE1sVEFQYktTODR6UndPWExha3l4X2tnTGtXQlFFWmtYbEQyYjRfSjZnMGxITmoxbFJzT3NBOTZWSElrRXd5RzlkZWNNRS12X29zbXgxZ2NuMUU1UU8wOGFkMmt0cUg4dVQ2T1g4alFz",
@@ -911,7 +911,7 @@
       "type": "News"
     },
     {
-      "id": "rss_848879289",
+      "id": "rss_73231179",
       "title": "On this day in space! Dec. 27, 1984: Scientists discovery infamous Mars meteorite Allan Hills 84001 in Antarctica",
       "source": "Space",
       "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxOQ1k4b0pJaGJXZHltcDY5VUI5bTRNZ1ROQ1ZtY1QyNXlXOXFMelBJZnZtcE5SdVpzRWdkUjZmQWo5dENWZWRHTjl1UDc2WVZkZDhQcmE2VmQ5RkMyRm5PV2pJNnR1MjNvSTlMV2YwaGk2ZTVFLWJOcENPN0VuOUJJS3BUbw",
@@ -923,7 +923,7 @@
       "type": "News"
     },
     {
-      "id": "rss_484659096",
+      "id": "rss_900853385",
       "title": "KKM to begin from Jan 12, city set for sports action",
       "source": "The Times of India",
       "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxORDgtSFkwZFVSakQyamlEQmlnSDJQVVpnZkVtSFlWQ2RVT1pYd1hFcG9abjI1U2NvVklxVWVpdldWeU5rY3c2SWx5VWd3TUxRb0dPVWpiemdMdldsYzAycUhPdmxmaldjSUtJM3ZQMVFSTlZubUdHZGVpNnFSWVNGalphTUtvUHZuaTlGUXg1U1BodFZuTXBudnhZMHBwMjlaZFdycmp5UGp2NlNfOGRrYjdqeXpmQTlVRHV0ZnlNWTdOMzTSAcgBQVVfeXFMT09TWmZPbVpwRWVnZnNGdldZUUhNNEVFWDhNRDJHbVJlUEladzNOZWUwQzQxbkpyQWlWdTI1ckVKN2IxNGg3MV9lb2htT0RTR1MtVnB0OTVLZmx3UGRPYkhaZUpkYm1HcG1HWkE5ZTZxWjBMMDhNNmYzelZ2OVE2bmx4STcyN2JvdUNFNGEzQzRhV2Rjb3JaT0lNaVE2ZnI4Mnh2ckRib09zRUJhWk8tdFV3bTdaMHZHQnhWdXVVRm15dmhON1R0eXE",
@@ -935,7 +935,7 @@
       "type": "News"
     },
     {
-      "id": "rss_334288746",
+      "id": "rss_233697549",
       "title": "Strengthening India’s Space Sovereignty",
       "source": "Press Information Bureau",
       "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE4wRTFPZGZsb0NmUHhjSTdJeFM0RzZaSkhSRm1kaW1sRkJUUXRuU3BNUHpmUnhxeUFuMXpMZU5tcDBDN1E4bEJQWDlWbzZuSEcwUFE1bklIQkFmaUQzdG0teWVvZlBBdDN2bEVVZTljdjd6VDZKb3ln",
@@ -947,7 +947,7 @@
       "type": "News"
     },
     {
-      "id": "rss_343937582",
+      "id": "rss_671820662",
       "title": "Is AI Affecting Engineering Jobs in India? US Study Reveals Changes in Hiring and Salaries",
       "source": "Shiksha.com",
       "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxNVjJmYTZJRHc3Qm1vTVVxMlpvODdtYWFUUkg5QjFMSDMzYlYwR3ZONjhObDk4OXk5Ty1mU3JSX0VHRjI1ZzNYeVFmd3FoZU9WaFJkb2xRN0NJaGpSUHBPdnBuN3F3TzVqdlV5NXJFeTRoYjJjZjE0MzQ2Y3c3c1ZaSVY1NDBsVnBvTmRYRkQzUEhMX1FQQVJ5ZUM3MDdHN2JHS0xpc2E0cWJxRGRmeFNua3pwN3pJZkhDbXIxV245S3owQzhEVW9FRG1OTmFCbmhEU0I1ckJ1aU5lZXpM",
@@ -959,7 +959,7 @@
       "type": "News"
     },
     {
-      "id": "rss_559708716",
+      "id": "rss_124412417",
       "title": "China Tech Weekly: Robots building robots, X-ray science and space exploration",
       "source": "CGTN",
       "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPNDRIMmRpSVlEdEVQYzNxNHppdHVwOEsxVjM3NEUtd2c1aVdZUU8xLWxPOC1MOUNDcVZRd2NqMUhicEs5Z0ZFNWhtandmOV9MaklqWUtKRS0tY3NpUzIxNjFuR1loOEo0bEhMblhMNV9LUmJac2QyZWFRa1pHUDBtSzgwXzNGSGFiTUNnNFZtRm5fVHYtN2RqMjBUWWttdVNOQUZzOWdIZTZsWkJfVlZTelR2aHdodw",
@@ -971,7 +971,7 @@
       "type": "News"
     },
     {
-      "id": "rss_163541933",
+      "id": "rss_20960104",
       "title": "Cybersecurity Careers in India: Top Jobs, Courses and Colleges",
       "source": "College Mentor",
       "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQVHd2MHlMbFZWT3BJc0d3THF3TS03T28ySDB6VzltLWtLTFhKWF9OLVY1ZDZfUnZjelBNRHQtdlU2d0d6LXFhTHl3SmRYZUlvR0k3LVl2QUI2VlFnNlRYdjcwLUxyZmxUcGZGb05MMkdPcVZPMm9uWHdyc2JhbDlyQ1ljbVd0RjM4MUtrREJsMVRDYUFsWlZr",
@@ -983,7 +983,7 @@
       "type": "News"
     },
     {
-      "id": "rss_101055261",
+      "id": "rss_199501398",
       "title": "Achievements of Department of Space - 2026",
       "source": "ISRO",
       "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTFBDb2dncVZ1ZkprejhyV1A0MTliUjVPVTd6bFJZa3V1UDd1bUlwY0xRaWFyMHlJSXBfWExXSFpIX2NzUWV6ZFdUOGtoQlJwRWNKM1RUYnRCRjZ1UEY5LVR5Zm94U29aazhya1JReHJwZzFJNkNUck1ZTA",
@@ -995,7 +995,7 @@
       "type": "News"
     },
     {
-      "id": "rss_976518573",
+      "id": "rss_156552028",
       "title": "Behold! The top 10 space images of 2026",
       "source": "Scientific American",
       "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQMmF2dHBOSmpIT28xM21xdm5fbG1EZXNOdl9JNnpqS1NEeUJoNVAtNGpjLTVZYUdna0V4NjgwSVV0LVYwb2p1ZE1uVTVMMlZYODJaaExhT3BTODZ1SGlDMGhHNG1LNUQ4SHI1YkNVTlFVY25OOGRIaVU5ejBEQWNmdWtSenZOWWF6M2c",
@@ -1007,7 +1007,7 @@
       "type": "News"
     },
     {
-      "id": "rss_350723060",
+      "id": "rss_794274841",
       "title": "Mega project gets big push, all 16 packages awarded under Nagpur-Mumbai Samruddhi Corridor",
       "source": "Projects Today",
       "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxOc284VHBHUDNheXg4MTdESHpSejRoSzBDQXVYTGE3WnoxeXFFNURVQk9oQy04NGVCOUZaNWRSdXk3TFpCY1NfOUtqdzZEWFM2Z1dzbkRoX19NTmNuamoyRmVrU05TNC1IekVKcU9vQ2VSa2tNZ2tkUk1yYnB5TnRBYTVtWkVVWWJLeWRZaDV6bjd4RzF5ak9iREc0aGxYN2JWa0dBRlMtdERqbDNGQlNERmZ6VV9IanRxS1FFeUdMUlo4SURncmc",
@@ -1019,7 +1019,7 @@
       "type": "News"
     },
     {
-      "id": "rss_978170568",
+      "id": "rss_366143425",
       "title": "Scholarships, Student Elections And Jobs Dominate Students' Concerns At ABVP Meet",
       "source": "Deccan Chronicle",
       "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxQcVd3LXNzYzN6RmhOR2NkVG11OUFyaFYxVHg3WTFvNHZISnpjSXlXZkpvTW9sVlJpY0t1anpmWDBrYTQ5NVdoWmZ6X3Y1V3B4UXl3bUU2WlhPOURVbUJ1NExuS09RUVlfSXBPLVVvRm9nODl6b0NrdkNydWVPVmdLVzJmMFZHbHBJSGxad21xSWtMVXprS1NyaXpuRE96TFlTM3VfbXpjRFptTmpsdTlCMDVrMVY3ODl6WnpncldlZGZPeVUtWE04U0FHVnk4VE1paWxfWFJiZjRkV00wbUHSAeMBQVVfeXFMTTUtQTB1bVFCQXY2SnBJUl80aHY4OEdxbTZNVDJmbVMybG9UQ1Z1MnhJZk1iVXc5Ykdvc2NXZ0dTdG5tbjQ2YWJVb1Nwbk5KZHJaQ00xcGhfOUUycDNUS0g1a04wM051cXl0Q0xxLWRMOTNJcVZrVENyM0NZN2JxbEFnS2RNMWUzamhQV0RZdFZELURDdm9tUzJsX3lqX2Z4NFExQ2UtUjZwOXlJaFRsTUZEVjJLQmV3eENabDh4ZWczRzJ0b2NVYUlySTQ1VGp0SGhqMXBBemdhNDRPS3diazd0Ylk",
@@ -1031,7 +1031,7 @@
       "type": "News"
     },
     {
-      "id": "rss_726305861",
+      "id": "rss_619553109",
       "title": "‘India-EU FTA to boost opportunities in healthcare education, jobs in Germany’: Indo–German Summit",
       "source": "The Statesman",
       "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxQMkNEb1FYQlpQNTBtNXVnTTZZeExTOVlPOUM3bHNlV3JrTTQxWVRwSy1Pa3JDLThzOUVYelNxU1JsMEl6aHI2WWg4T1N6V3drQjRqcjNIUG5uM19uRGkzZFR3WjgtTVE2WTRiNzVTM2tvRVlKVXloZUN5RjhLU2ozeXFYSTdnYzl1MFNNYWNodWV0ZE5DbURScXg5SVZrMFJicG9UYVZuSjZtenBUdjhXM2o5MDdUa1pjNjJoSnNwWFFlZHVfRDlDV0FEcFVXbDFBYTFxWHVIaU9lN01zd1HSAeMBQVVfeXFMTVh0ZnRyeXRoQVJXcUVDUTBYQ2RtYnlJVVQ0TEd2c1pyREZiXzJZeTJmQjkzdXFrREc5cW55Qm9vOVQ4TjZ1dW9wd0hHdnpESVg2dXR6WDRkdHMxZHVFSkdBaUtzdE82S3pnTW1IYVVmNFAzemJEbnBqemRfMmRwZUVkaVF5THhXNWozbWxHcXFuSWN5R3psVElTc1hiVncxQ0FEeUhXd0wzTUUtejZrMXFNN2RYbk1KNmVVVmw5T2d3a1hHaFR5QzdFczlaZ011Vlo3Ung3ZnBKTUN6bDg4SmgwblU",
@@ -1043,7 +1043,7 @@
       "type": "News"
     },
     {
-      "id": "rss_510135059",
+      "id": "rss_407064562",
       "title": "IPAC Continues to Transform Science and Exploration after 40 Years of Discovery",
       "source": "Caltech",
       "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNUGhqOWtjdG05cm9rNjdlM19OQlFyRHR4WTdTQ0R5YkExSHI4SzQ0Zm5RcTBiLVdSbjlNYVg2RmRiWTliM090V2l0d3p0cmNKV21VQ1FWc3FKMEtFbE5Ia2lVWTAyeV83dHhrMUF3cVdVc2pvVlZEa0JzY1hhZm43dXRxaXlCZFBDUHBibF9NUzhQaG9sYWxULVRPUU9reTRQMEdUSzZ5MTVzUHgtRlNJY3ViZF8",
@@ -1055,7 +1055,7 @@
       "type": "News"
     },
     {
-      "id": "rss_805022405",
+      "id": "rss_264618719",
       "title": "Global Wind Day 2026",
       "source": "Press Information Bureau",
       "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBoZmtOaGVXX0g4RmlpMXczcElEekNlWGlOanl2SlBscDlrbzVCMm5IODE5bTA2X3IzUThPQ3dCclNvVFU0OU9YaXNmRUlPSmpQeEY5TkE5Ync3bzV0aEdTUXJLN0RPUFh3ZFM1elVoMWtYZ2kzZWc",
@@ -1067,7 +1067,19 @@
       "type": "News"
     },
     {
-      "id": "rss_137568176",
+      "id": "rss_923626716",
+      "title": "Indo-German Summit puts healthcare jobs, skill development at centre of India-Germany partnership",
+      "source": "Bureaucrats India",
+      "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxQS05yRjNhemVhWHAyUHF1WGU0WXVkZ2tZMy14Z0xOYUlOQ2VuMlZoMkR1amQyV2V5dlpTeVgtSDYzNGlYaXpBdnhRcURmLS1IYk9kSW9QLXdEUGNUU2JabHIydnF1UUtrQ0IwMk5qOHFwMllOOHAtWk03Y0UtVW1UWE5SWlRTZF9NQmZnX1RLY1ZEZlB1UmhES28yTDQ3U2laNkluRG9qWXQzOGxSeHRJMkFfTVd2VVJHbi1oQ1EwYXp3aFRTZVBFQ2RvWlVYRGtoa2Jqc1hzdl8tWUln",
+      "pubTs": 1798021805000,
+      "dateLabel": "23 Dec 2026, 04:00 PM",
+      "description": "",
+      "topic": "careers",
+      "importance": "General update",
+      "type": "News"
+    },
+    {
+      "id": "rss_714947909",
       "title": "Mistral Discovery: Open Science Research Team",
       "source": "Mistral AI",
       "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTFBmQzBHdzVPY2ZRcFNJd1BvdlNGMVFER1lUblNoN1Fvak1NS1pEcF9YSkwwcEgtcEc4UHJSU3NkcXI5TXU0VG5Dd2xqSFF1RlVzVzdUOA",
@@ -1079,19 +1091,7 @@
       "type": "News"
     },
     {
-      "id": "rss_777654035",
-      "title": "Classrooms to Careers: Can Indian Schools Bridge the Gap Between Learning and Work?",
-      "source": "ET Education",
-      "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxOZVdsOERUWXJYN3J0RVpZWF95VDQ0ZHRQWi1qVDdwM3N2ZzZ6bC03bi1FVlM0RkNKcEFBVHBWaWdNaEtiSjRJdTdRRXdkanZ2NnVxLXNBWFR5Sk52cC1uUnBEQW03WUJaY2hIYndldkRGX2t0TlplRWtXTU93Z0MzaW50QlY3eDI1T0FPV2YyWjNBbzVUTXhzZWRwelZDOGd5NHduSDZhNmtqbXV4V3hCWnNPeVdiU3JwZGVMYmp5LTdtMjNZenhmSEREZ1pfdUF1NUkwRS1aZ042eWfSAeABQVVfeXFMUENCNWtkcGFIN3BvazhrYnRqaW42ZjVqUUdDZVFaZTA0NVh4S1FTOTVZWTBYVkhtRG50aW5GY2pOMGNSSmZybUJ0X21uY1J6cWViTklaUktXZlhLS1lPOWVoUG5FRi1OeTFtZnp0TmtueF9RQ1ZiRGdrMWRhTUR1Q2E3QVh5N3ZXSGs0WGhQRmlsWDR1elpBNnV1dWZTdzVDU1RLejFHOVZnVTluMmVnaDFJa1VoQm5fNkJGZWJJLVhzUVRGUm5IZTlXM0k1Z1k0MXhFM3NYbGgyNm9TQXQtV2M",
-      "pubTs": 1797494400000,
-      "dateLabel": "17 Dec 2026, 01:30 PM",
-      "description": "",
-      "topic": "careers",
-      "importance": "General update",
-      "type": "News"
-    },
-    {
-      "id": "rss_600212800",
+      "id": "rss_56108971",
       "title": "2027 Global Economic Outlook: the rising cost of growth",
       "source": "EY",
       "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE1BWDZOV3dxSzh5TVpZanFlWklUY3ZKZjRSRzIzdURVb0V4Z3NnbzZjdk1iX2N6MGhLUkh1XzQyZUhJNnFlRE1LaEpaNUFvOFFFVld4ZnZ4M2syTTlkSFpucGVURFZNYWtfVlF3T29BZkJ2VnVq",
@@ -1103,7 +1103,7 @@
       "type": "News"
     },
     {
-      "id": "rss_867620250",
+      "id": "rss_627333324",
       "title": "We need to talk about interest rates",
       "source": "CaixaBank Research",
       "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPbjJFMS13N1NoeTB5Rk9kQ3ZZR0oyWjZ1eGZUWm8xMjh4V0lQZmtnQndsU3VvdHBkd1Vud2R1cGw2dTlLRWZySjgwalh5N1VWNVQ3UHVYMXlGSTNUYmdyT2FoZFh2TmcwS0pDUzVkSHhIWVdPdTF5aGNrdXVUanJIU05IQmppbWVRTFZha1E1N1lZUF9KY0Y1TDd2THl0c1BOZG50XzRaUEJxUQ",
@@ -1115,7 +1115,7 @@
       "type": "News"
     },
     {
-      "id": "rss_504054251",
+      "id": "rss_446076318",
       "title": "China’s New World Order: How Global Rupture Supercharged Xi Jinping’s Ambition",
       "source": "Foreign Affairs",
       "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE8ydEUyWWFzYjhLZzlNV24weW9mVGlpS1haNEhranRVeHV3QjdKY2FtMjNVMWRsWUNDajROU0Y2dmxnY2R1bnZ1dE03TUlLSllGRWxVX2Q2U2tacUlkWkJUNEFSVEd6Qm1wdFoyMWNFNWFSaVJkVHVPRlNB",
@@ -1127,7 +1127,7 @@
       "type": "News"
     },
     {
-      "id": "rss_186057765",
+      "id": "rss_219220985",
       "title": "Maharashtra CM Performs Groundbreaking for XSIO Park Three in Nagpur",
       "source": "Machine Maker",
       "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQTm9odkEtUFhTaUc4enUxcGxLcHpVY0o3UGlHUjRHR3RRQVZKUVF2Y1lSWWVLZG81NTl6b1JOb2QyTFl3Q3lTN25EZkJYQkZKSWlMUFhPelNXUXpxOG5Zc1V1R09oaVhYT2pXTFRkOTkzUk5kSEpIM3JBWEtWdzRJSFZTWjNaNjJVNnRSc245R3BZb3lzYk5hVG5YMVF0TklVSzN0Zw",
@@ -1139,7 +1139,7 @@
       "type": "News"
     },
     {
-      "id": "rss_432245103",
+      "id": "rss_808214103",
       "title": "‘Nagpur one of the fastest-developing cities in world’",
       "source": "The Hitavada",
       "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNeEVlZnRlWURQYnVUZ080aVgxVkVqUFNEb1RZNnJ2MEhubnk4QWJudmpfeTZsOFdObTc3XzYtZWhKVDA1Zng5ZTItWEpwQzBKRjRLdHNOTnVDQ3JRT2VoNjh5azRhclJ2RWJwdHd1dEJTbU0zQ1ZyUU9jM2RYLWhoMUNsUVFpUTJNUkx3UDdENkp6SWM1WTc4T2pYR0hYcVhzSExN",
@@ -1151,7 +1151,7 @@
       "type": "News"
     },
     {
-      "id": "rss_776887728",
+      "id": "rss_694072890",
       "title": "Press Releases",
       "source": "Reserve Bank of India",
       "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE5vcXhGd0VrMFhoNS1yN3RUQWl3TFhLV2t4MU5KXzVVNmNlUURsQVIxb0M2RTJDaThSeDh2bTYwYXNQQWhfd3BydzFyNGxnU25fMUJxYnoyOFBxcmNPcFRZcW5wQ1MyeXZSQWNhWGltYw",
@@ -1163,7 +1163,7 @@
       "type": "News"
     },
     {
-      "id": "rss_779463878",
+      "id": "rss_170787473",
       "title": "New Nagpur to Become Planned Business City: Fadnavis",
       "source": "Nagpur Today",
       "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTFByLVlKQmxZOV9UbkwzSTlUOU5tcFVwek9vWkpfejZnVXZfREx2Tk11eURvRHRjRDJfdEVPMU5Zak5ILWlGRFl2UG84T1hwaVFaVVpyWmVpbm1VTU5xTHFzdERwUzVIVW5rY0Q1a2dnVGVYOC1PTjBIcg",
@@ -1175,7 +1175,7 @@
       "type": "News"
     },
     {
-      "id": "rss_280162749",
+      "id": "rss_875610278",
       "title": "Interest rates rise in the major developed economies amid stubbornly elevated inflation",
       "source": "S&P Global",
       "url": "https://news.google.com/rss/articles/CBMi-gFBVV95cUxNamJBWG9SREJsQ2o5dE40YkhXVlo3SVZsQUVoVFR5UlF5SEp2bnhEZDNLZE9XYnJtN05ZY3FOYzVWRmJKUjZXWkNVM0M1bV9OQ1hSb0hLY1JtaGdjb2JGM0hqR3g5a1lPNlpKaGhiRGJrRHoySDR3MHJKSnZLMTZadEM4YU9JbEtDYXcteHhiblMtYXJPbWtsRTdNbFJ1NWZBelBVU1h0SnlXRkdISU1WZ1dudkpvVENuNzV3NFlpUlMzU1NGa191bkJtaWJpQjVXQ1RkUHM4UlZKb1Z6WDdMZU1NOGdHcU51eDJaY2o2aUQyMnBDMy15UFZ3",
@@ -1187,7 +1187,7 @@
       "type": "News"
     },
     {
-      "id": "rss_550488645",
+      "id": "rss_361876470",
       "title": "Nagpur plans INR 1 lakh crore development programme with market redevelopment and transport projects",
       "source": "PropNewsTime",
       "url": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxNWlBMbGRoRWp1ZWFPV2ZmbFZ5aGU2MmV0SENDR1F6Y19PUnlwclZDQVpCUUdKT1hoTXlDLTZBaFgzSHVqeUNYYm1RbDlqMHVXVHJ5MFZQbm1DNE9IN05qNzZTTk1HcDFhQ3g5eDAtMjI3OU1KUUlRcWJ4NmN0MU40dTZPMnNsM21qdWk3Nko4UlFocE5WM3pqNncyZVJOM2loQXgtTVBLRVlPVG4zTVphQUtCOHREOGJlbTZnelhESUtoWDN3ZkFrTy1hbUZ6Rm5Nd21nbDJoSDFLMnBmQmVRUWFoYjVRdmc",
@@ -1199,7 +1199,7 @@
       "type": "News"
     },
     {
-      "id": "rss_927140823",
+      "id": "rss_839212866",
       "title": "BIS Nagpur Celebrates World Standards Day 2026 with Focus on SDG 7: Affordable and Clean Energy",
       "source": "Press Information Bureau",
       "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE4yT3NOVjI3UUR0RW80b1E3QmNmTW9EQW5ITGd2SVdXZE9lbFkyS1ZFQUVsZmlGbmJMTzVfSVNaX3Q4VzBXQjd5ZzVpbUJsWi05LUJFTTlydFhmNXp5LTNDdVNoaGFlM0RSSHlFTGxKSjI0WndkYkhyZ2lR",
@@ -1211,7 +1211,7 @@
       "type": "News"
     },
     {
-      "id": "rss_154688313",
+      "id": "rss_297266784",
       "title": "Treebo Hospitality Ventures opens Medalio Boutique Nagpur",
       "source": "Hotelier India",
       "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOUzMwWnBvUUFqSEp4LUFBYUNNaEloVWFRdXZTNXpOeUU3aUp0NHNSN2VJTGVPY213OTB1LS01c21TWWE5VGtzR0NobTNNLThqWFB2T1BHU3paRERWQ2VHWnZ5S19nMEhHX1hoU1ZKQlE5cmRVWnpXMy1aSE83TkdaUjFmSUdHYkY5Y3kwaUl1a1RLVnpjM3M1T1RHenNzcWEx",
@@ -1223,7 +1223,7 @@
       "type": "News"
     },
     {
-      "id": "rss_792883356",
+      "id": "rss_422479853",
       "title": "What Explains Global Inflation",
       "source": "World Bank Group",
       "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE13TXg3bFh6ektWT3N0SUNHczVuX3hyazdLME84Zk00d3V6ZFc2UzRkTWx6bWpTNGZNaW51VTlNSThBTndiTmY0bDBBTXRwMjdiVGlZTWpUN0x1SC1xVkw4S1V1UE1jT3haaURyZ3lxUQ",
@@ -1237,7 +1237,7 @@
   ],
   "rbiItems": [
     {
-      "id": "rss_635368602",
+      "id": "rss_156562355",
       "title": "RBI to conduct 14-day Variable Rate Repo (VRR) auction under LAF on December 30, 2026",
       "source": "rbi.org.in (Official)",
       "url": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64283",
@@ -1249,7 +1249,7 @@
       "type": "Official Release"
     },
     {
-      "id": "rss_258492364",
+      "id": "rss_788228878",
       "title": "RBI imposes monetary penalty on Shri Chatrapati Shivaji Maharaj Sahakari Bank Niyamith, Gulbarga, Karnataka",
       "source": "rbi.org.in (Official)",
       "url": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64282",
@@ -1261,7 +1261,7 @@
       "type": "Official Release"
     },
     {
-      "id": "rss_509837276",
+      "id": "rss_921159339",
       "title": "RBI imposes monetary penalty on Sree Harihareshwara Urban Co-operative Bank Limited, Harihar, Karnataka",
       "source": "rbi.org.in (Official)",
       "url": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64281",
@@ -1273,7 +1273,7 @@
       "type": "Official Release"
     },
     {
-      "id": "rss_847577828",
+      "id": "rss_658085442",
       "title": "RBI imposes monetary penalty on Aroodh Jyoti Pattana Sahakara Bank Niyamitha, Athani, Karnataka",
       "source": "rbi.org.in (Official)",
       "url": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64280",
@@ -1285,7 +1285,7 @@
       "type": "Official Release"
     },
     {
-      "id": "rss_349432599",
+      "id": "rss_55909466",
       "title": "RBI imposes monetary penalty on The Belagavi District Central Co-operative Bank Ltd., Karnataka",
       "source": "rbi.org.in (Official)",
       "url": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64279",
@@ -1297,7 +1297,7 @@
       "type": "Official Release"
     },
     {
-      "id": "rss_406707197",
+      "id": "rss_191192789",
       "title": "RBI invites public comments on the Reserve Bank of India (Non-Banking Financial Companies – Branch Authorisation) Second Amendment Directions",
       "source": "rbi.org.in (Official)",
       "url": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64278",
@@ -1309,7 +1309,7 @@
       "type": "Official Release"
     },
     {
-      "id": "rss_648721605",
+      "id": "rss_400032465",
       "title": "State Government Securities - Full Auction Result",
       "source": "rbi.org.in (Official)",
       "url": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64277",
@@ -1321,7 +1321,7 @@
       "type": "Official Release"
     },
     {
-      "id": "rss_833925226",
+      "id": "rss_796688977",
       "title": "RBI issues Amendment Directions for entity-wise Digital Banking Channels Authorisation, Directions, 2025",
       "source": "rbi.org.in (Official)",
       "url": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64276",
